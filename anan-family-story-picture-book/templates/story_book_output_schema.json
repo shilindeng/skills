@@ -1,0 +1,37 @@
+{
+  "project_title": "",
+  "batch_generation_mode": "single_book",
+  "story_count": 1,
+  "image_generation_mode": "final_page_image",
+  "image_assets": [],
+  "stories": [
+    {
+      "title": "",
+      "subtitle": "",
+      "age_range": "5-6岁",
+      "grade_stage": "幼儿园马上大班",
+      "story_theme": "",
+      "story_goal": "",
+      "virtue_focus": [],
+      "novelty_hook": "",
+      "display_mode": "family_private_print",
+      "image_generation_mode": "final_page_image",
+      "child_character": {},
+      "family_character_system": {},
+      "featured_family_members": [],
+      "visual_style": {},
+      "story_outline": {},
+      "cover_page": {},
+      "title_copyright_page": {},
+      "gift_dedication_page": {},
+      "family_intro_page": {},
+      "story_pages": [],
+      "ending_page": {},
+      "back_cover_page": {},
+      "print_book_structure": {},
+      "parent_guide": {},
+      "safety_notes": []
+    }
+  ],
+  "batch_summary": {}
+}

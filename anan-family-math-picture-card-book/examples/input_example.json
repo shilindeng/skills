@@ -1,0 +1,21 @@
+{
+  "child_name": "安安",
+  "age": 5,
+  "grade_stage": "幼儿园大班",
+  "interests": ["小兔子", "积木", "粉色", "月亮"],
+  "favorite_color": "粉色",
+  "favorite_animal": "小兔子",
+  "favorite_toys": ["积木", "贴纸"],
+  "math_topic": "10以内加减法",
+  "learning_goal": "通过图片理解数量合并和减少",
+  "difficulty_level": "基础",
+  "card_count": 8,
+  "featured_family_members": ["爸爸", "奶奶", "表姐雨涵"],
+  "display_mode": "family_private_print",
+  "image_generation_mode": "final_card_image",
+  "card_side_mode": "front_and_back",
+  "include_answer_in_image": false,
+  "visual_style": "温馨水彩儿童数学卡片风格",
+  "print_product_type": "16页数学卡片小册子",
+  "output_format": "json_and_markdown"
+}

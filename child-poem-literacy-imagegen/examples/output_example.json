@@ -1,0 +1,323 @@
+{
+  "book_title": "安安和月亮的悄悄话",
+  "series_name": "宝宝古诗识字绘本",
+  "suitable_age": "4岁+亲子共读",
+  "poem": {
+    "title": "静夜思",
+    "author": "李白",
+    "original_text": "床前明月光，疑是地上霜。举头望明月，低头思故乡。",
+    "pinyin": [
+      "chuáng qián míng yuè guāng",
+      "yí shì dì shàng shuāng",
+      "jǔ tóu wàng míng yuè",
+      "dī tóu sī gù xiāng"
+    ],
+    "short_explanation": "晚上，月光照到床前，亮亮的，像地上有一层白白的霜。安安抬头看看月亮，心里想起远方熟悉的人和家。"
+  },
+  "child_role": {
+    "child_display_name": "安安",
+    "family_cast": {
+      "father": "爸爸士林",
+      "mother": "妈妈徐贞",
+      "optional_companions": ["子辰", "琪琪", "航航", "雨涵"]
+    },
+    "character_consistency": "安安是4岁幼儿园孩子，圆脸、明亮眼睛、温柔好奇，穿粉色小外套或粉色睡衣，抱小兔子玩偶。"
+  },
+  "visual_style": "温馨水彩儿童绘本",
+  "batch_generation_mode": {
+    "mode": "single_poem_full_book",
+    "poem_count": 1,
+    "formula": "单首完整绘本 = 15页；启用打卡补页 = 16页",
+    "expected_image_count": 16,
+    "explanation": "本示例是《静夜思》单首完整绘本，包含封面、扉页、8页故事、2页识字卡、1页亲子互动、结尾、封底和打卡补页。"
+  },
+  "page_order": [
+    "cover_page",
+    "title_copyright_page",
+    "story_pages",
+    "literacy_card_pages",
+    "parent_child_activity_pages",
+    "ending_page",
+    "back_cover_page",
+    "optional_bonus_page"
+  ],
+  "cover_page": {
+    "page_type": "cover_page",
+    "page_title": "安安和月亮的悄悄话",
+    "page_text": "宝宝古诗识字绘本\n《静夜思》",
+    "poem_line": "",
+    "pinyin": "",
+    "literacy_focus": ["月"],
+    "image_prompt": "竖版儿童绘本封面，书名《安安和月亮的悄悄话》，副标题“宝宝古诗识字绘本：《静夜思》”，4岁安安穿粉色小外套，抱小兔子玩偶，爸爸士林和妈妈徐贞陪在身边，窗外圆月温柔明亮，大面积留白，温馨水彩儿童绘本风，适合打印封面，不包含学校、住址、电话，不生成真实照片。",
+    "print_notes": "封面标题大而清楚，人物和月亮不压住书名，预留装订边距。"
+  },
+  "title_copyright_page": {
+    "page_type": "title_copyright_page",
+    "book_title": "安安和月亮的悄悄话",
+    "series_name": "宝宝古诗识字绘本",
+    "child_display_name": "安安",
+    "poem_title": "静夜思",
+    "based_on": "根据唐诗《静夜思》创作",
+    "created_for": "为安安创作的专属古诗识字绘本",
+    "reading_age": "适合4岁+亲子共读",
+    "creation_note": "本绘本将古诗意境、儿童识字和亲子共读结合，适合家庭陪伴阅读。",
+    "copyright_note": "本册内容仅供家庭亲子阅读、学习和个人打印使用。",
+    "privacy_note": "本册默认使用孩子昵称，不包含学校、住址、电话等个人隐私信息。",
+    "parent_note": "建议家长陪伴孩子慢慢读、指一指、说一说，不要求一次记住所有内容。",
+    "print_notes": "书名居中，信息区简洁排列，下方保留家长手写日期，整页留白充足，适合黑白打印也能阅读。",
+    "image_prompt": "竖版 A5 或方形绘本扉页/版权页，顶部居中书名《安安和月亮的悄悄话》，中部简洁信息卡写明系列名、孩子昵称安安、古诗《静夜思》、适合4岁+亲子共读、家庭使用说明、隐私说明，底部保留家长手写日期区域。温馨水彩儿童绘本风，月亮和小兔子小装饰，大面积留白，不出现ISBN、出版发行、出版社、地址、电话。"
+  },
+  "story_pages": [
+    {
+      "page_type": "story_page",
+      "page_title": "月亮来敲窗",
+      "page_text": "晚上，月亮轻轻来到窗边。",
+      "poem_line": "床前明月光",
+      "pinyin": "chuáng qián míng yuè guāng",
+      "literacy_focus": ["月"],
+      "image_prompt": "安安穿粉色睡衣抱着小兔子，坐在温暖房间里看窗外月亮，爸爸士林和妈妈徐贞在旁边陪伴。页面直接写入拼音在上、诗句在下：chuáng qián míng yuè guāng / 床前明月光，并放“月 yuè 月亮”识字贴纸。温馨水彩儿童绘本风，文字清楚，安全温暖。",
+      "print_notes": "拼音放在诗句上方，字距宽松。"
+    },
+    {
+      "page_type": "poem_scene_page",
+      "page_title": "亮亮的月光",
+      "page_text": "亮亮的光，落在床前。",
+      "poem_line": "床前明月光",
+      "pinyin": "chuáng qián míng yuè guāng",
+      "literacy_focus": ["光"],
+      "image_prompt": "月光像一条柔软小路照在床前，安安伸手指向月光，小兔子玩偶在旁边。图片直接包含拼音和诗句、识字卡“光 guāng 月光、灯光”、短解析“月光是月亮送来的亮亮礼物”。留白充足，温馨水彩风。",
+      "print_notes": "避免文字压在高亮月光上。"
+    },
+    {
+      "page_type": "poem_scene_page",
+      "page_title": "像白白的霜",
+      "page_text": "白白的光，像一层霜。",
+      "poem_line": "疑是地上霜",
+      "pinyin": "yí shì dì shàng shuāng",
+      "literacy_focus": ["床"],
+      "image_prompt": "安安和妈妈徐贞蹲在地毯旁观察柔白月光，画面温暖不寒冷。图片直接写入拼音在上、诗句在下：yí shì dì shàng shuāng / 疑是地上霜；识字卡“床 chuáng 小床”。儿童安全，温馨水彩风。",
+      "print_notes": "霜的解释要儿童化，不做寒冷压抑画面。"
+    },
+    {
+      "page_type": "story_page",
+      "page_title": "安安抬头看",
+      "page_text": "安安抬头，找一找月亮。",
+      "poem_line": "举头望明月",
+      "pinyin": "jǔ tóu wàng míng yuè",
+      "literacy_focus": ["头"],
+      "image_prompt": "安安抬头看窗外圆月，爸爸士林温柔陪在旁边，不站高处。图片里直接写入拼音和诗句“jǔ tóu wàng míng yuè / 举头望明月”，识字卡“头 tóu 抬头、低头”，亲子提示“请安安做一做抬头”。",
+      "print_notes": "人物动作安全，不表现危险攀爬。"
+    },
+    {
+      "page_type": "poem_scene_page",
+      "page_title": "明明的月亮",
+      "page_text": "圆圆的月亮，在夜空里发光。",
+      "poem_line": "举头望明月",
+      "pinyin": "jǔ tóu wàng míng yuè",
+      "literacy_focus": ["明"],
+      "image_prompt": "窗外大圆月和星星，安安抱小兔子微笑，爸爸妈妈轻声陪读。图片直接包含“明 míng 明亮、明月”识字卡，拼音在诗句上方，短解析“明月就是亮亮的月亮”。",
+      "print_notes": "夜色柔和，不做恐怖夜晚。"
+    },
+    {
+      "page_type": "story_page",
+      "page_title": "低头想一想",
+      "page_text": "安安低头，心里想起家。",
+      "poem_line": "低头思故乡",
+      "pinyin": "dī tóu sī gù xiāng",
+      "literacy_focus": ["思"],
+      "image_prompt": "安安低头抱着小兔子，爸爸妈妈坐在旁边，桌上有小相册和月亮贴纸。图片直接写入拼音和诗句“dī tóu sī gù xiāng / 低头思故乡”，识字卡“思 sī 想一想”。温暖不孤单。",
+      "print_notes": "情绪温柔，不渲染孤独。"
+    },
+    {
+      "page_type": "poem_scene_page",
+      "page_title": "熟悉的地方",
+      "page_text": "乡，是心里熟悉的地方。",
+      "poem_line": "低头思故乡",
+      "pinyin": "dī tóu sī gù xiāng",
+      "literacy_focus": ["乡"],
+      "image_prompt": "安安和爸爸妈妈一起看温暖小屋和月亮图画，图片直接包含“乡 xiāng 家乡、故乡”识字卡、拼音在诗句上方、短解析“故乡是让人想念的熟悉地方”。",
+      "print_notes": "解释适合4岁，不讲复杂历史背景。"
+    },
+    {
+      "page_type": "parent_child_reading_page",
+      "page_title": "一起读完整古诗",
+      "page_text": "爸爸妈妈陪安安慢慢读。",
+      "poem_line": "全诗",
+      "pinyin": "chuáng qián míng yuè guāng / yí shì dì shàng shuāng / jǔ tóu wàng míng yuè / dī tóu sī gù xiāng",
+      "literacy_focus": ["月", "光", "头", "乡", "床", "思"],
+      "image_prompt": "亲子共读页，安安坐在爸爸士林和妈妈徐贞中间，桌上有6张识字卡。图片直接完整写入《静夜思》原文和拼音，拼音在每句上方，识字重点月、光、头、乡、床、思做成贴纸卡，亲子问题“你最喜欢哪一个字？”。",
+      "print_notes": "全诗文字必须清晰，不要拥挤。"
+    }
+  ],
+  "literacy_card_pages": [
+    {
+      "page_type": "literacy_card_page",
+      "page_title": "识字卡：月、光、头",
+      "page_text": "月、光、头",
+      "poem_line": "全诗",
+      "pinyin": "yuè / guāng / tóu",
+      "literacy_focus": ["月", "光", "头"],
+      "image_prompt": "识字卡页，三张大卡片：月 yuè 月亮/月光，光 guāng 月光/灯光，头 tóu 抬头/低头。每张卡有图像记忆和一句安安相关例句，风格温馨水彩，留白充足，文字直接在图中。",
+      "print_notes": "每张卡片边界清楚，适合裁切或整页阅读。"
+    },
+    {
+      "page_type": "literacy_card_page",
+      "page_title": "识字卡：乡、床、思",
+      "page_text": "乡、床、思",
+      "poem_line": "全诗",
+      "pinyin": "xiāng / chuáng / sī",
+      "literacy_focus": ["乡", "床", "思"],
+      "image_prompt": "识字卡页，三张大卡片：乡 xiāng 家乡/故乡，床 chuáng 小床/床前，思 sī 想一想/思念。每张卡有简单图像记忆和安安例句。温馨水彩风，文字清楚。",
+      "print_notes": "解释儿童化，不用生僻词。"
+    }
+  ],
+  "parent_child_activity_pages": [
+    {
+      "page_type": "parent_child_activity_page",
+      "page_title": "亲子互动：找月亮",
+      "page_text": "请安安指一指：月亮在哪里？月光在哪里？",
+      "poem_line": "全诗",
+      "pinyin": "",
+      "literacy_focus": ["月", "光", "头", "乡"],
+      "image_prompt": "亲子互动页，安安和爸爸妈妈一起玩找字游戏，页面直接写入3个问题：月亮在哪里？安安可以做抬头动作吗？你想把哪张识字卡贴到月亮旁边？留出家长打勾区域，温馨水彩风。",
+      "print_notes": "问题少而清楚，不制造学习压力。"
+    }
+  ],
+  "ending_page": {
+    "page_type": "ending_page",
+    "page_title": "晚安，月亮",
+    "page_text": "晚安，月亮。晚安，安安。",
+    "poem_line": "低头思故乡",
+    "pinyin": "dī tóu sī gù xiāng",
+    "literacy_focus": ["乡"],
+    "image_prompt": "结尾页，安安抱着小兔子，爸爸妈妈在旁边微笑陪伴，窗外有月亮。图片直接包含简短回顾“今天我们认识了月、光、头、乡、床、思”，温馨睡前故事风，适合打印结尾页。",
+    "print_notes": "结尾温柔，不放新知识负担。"
+  },
+  "back_cover_page": {
+    "page_type": "back_cover_page",
+    "series_name": "宝宝古诗识字绘本",
+    "back_cover_title": "下一次，我们再一起走进一首诗",
+    "back_cover_copy": "每一首古诗，都是一个小小的世界。和孩子一起读、一起看、一起认字，把美好的句子慢慢留在心里。",
+    "this_book_review": "这一册，我们和安安一起走进了《静夜思》的月亮世界。",
+    "literacy_summary": "本册认识了：月、光、头、乡、床、思。",
+    "next_book_hint": "下一本推荐：《春晓》",
+    "parent_signature_area": "亲子共读日期：____年__月__日  家长签名：________",
+    "series_position_placeholder": "第____本古诗识字绘本",
+    "optional_qr_placeholder": "二维码预留区：可放朗读音频、电子版或更多绘本入口",
+    "image_prompt": "温馨水彩儿童绘本风格，4岁安安的卡通简化背影或侧影，穿粉色睡衣，抱着小兔子玩偶，坐在窗边看月亮，画面安静温暖，柔和夜色，大面积留白，适合作为儿童绘本封底小插图，不包含真实人物照片，不包含危险元素，不生成真实二维码。",
+    "print_notes": "上方可放一句温柔文案，中间放小插图，下方放亲子签名/打卡区，可预留二维码区域但不生成真实二维码。"
+  },
+  "optional_bonus_page": {
+    "page_type": "bonus_page",
+    "bonus_page_title": "我的古诗小打卡",
+    "content": "我和家人一起读了这首诗：□ 第1遍 □ 第2遍 □ 第3遍",
+    "drawing_area": "请宝宝画一画今天最喜欢的画面。",
+    "parent_note_area": "家长记录：__________",
+    "image_prompt": "温馨水彩儿童绘本风格的打卡页，顶部写“我的古诗小打卡”，中间有三枚月亮形打卡框，下方大面积空白涂色区和家长记录区，不包含真实个人信息。",
+    "print_notes": "作为补页使用，让总页数更适合装订。"
+  },
+  "literacy_cards": [
+    {
+      "character": "月",
+      "pinyin": "yuè",
+      "simple_meaning": "晚上天上亮亮的月亮",
+      "words": ["月亮", "月光"],
+      "sentence": "安安看见圆圆的月亮。",
+      "memory_image": "月字像一弯月亮挂在天上",
+      "interactive_task": "请安安在图里找一找月亮。"
+    },
+    {
+      "character": "光",
+      "pinyin": "guāng",
+      "simple_meaning": "亮亮的东西发出来的光",
+      "words": ["月光", "灯光"],
+      "sentence": "月光照在安安的小床前。",
+      "memory_image": "光像小太阳发出亮亮的线",
+      "interactive_task": "请安安指一指哪里有光。"
+    },
+    {
+      "character": "头",
+      "pinyin": "tóu",
+      "simple_meaning": "我们身体最上面的部分",
+      "words": ["抬头", "低头"],
+      "sentence": "安安抬头看月亮。",
+      "memory_image": "头像一个小脑袋",
+      "interactive_task": "请安安做一做抬头和低头。"
+    },
+    {
+      "character": "乡",
+      "pinyin": "xiāng",
+      "simple_meaning": "熟悉的家乡和地方",
+      "words": ["家乡", "故乡"],
+      "sentence": "安安听爸爸妈妈说家乡。",
+      "memory_image": "乡像弯弯的小路连着熟悉的家",
+      "interactive_task": "请安安说一说喜欢家里的什么。"
+    },
+    {
+      "character": "床",
+      "pinyin": "chuáng",
+      "simple_meaning": "睡觉休息的小床",
+      "words": ["小床", "床前"],
+      "sentence": "安安的小床前有月光。",
+      "memory_image": "床字像屋子里有一张床",
+      "interactive_task": "请安安找一找图里的小床。"
+    },
+    {
+      "character": "思",
+      "pinyin": "sī",
+      "simple_meaning": "在心里想一想",
+      "words": ["思念", "思考"],
+      "sentence": "安安看月亮，心里想一想。",
+      "memory_image": "思字下面有心，表示心里在想",
+      "interactive_task": "请安安说一说现在想到了什么。"
+    }
+  ],
+  "parent_child_questions": [
+    "月亮在哪里？请安安指一指。",
+    "安安可以做一做“抬头”和“低头”吗？",
+    "你最喜欢哪一个字：月、光、头、乡、床，还是思？"
+  ],
+  "parent_reading_advice": [
+    "每次只读一两页也可以，不要求一次读完。",
+    "先看图，再读诗，再找字。",
+    "如果孩子只愿意看图，可以先让孩子讲画面，家长再轻声读诗。"
+  ],
+  "print_book_structure": {
+    "book_format": "printable_picture_book",
+    "recommended_size": "A5 或 210mm x 210mm 方形绘本",
+    "orientation": "portrait 或 square",
+    "binding_suggestion": "骑马钉、胶装或环装",
+    "page_order": [
+      "cover_page",
+      "title_copyright_page",
+      "story_pages",
+      "literacy_card_pages",
+      "parent_child_activity_pages",
+      "ending_page",
+      "back_cover_page",
+      "optional_bonus_page"
+    ],
+    "minimum_page_count": 12,
+    "recommended_page_count": 16,
+    "batch_generation_mode": {
+      "mode": "single_poem_full_book",
+      "formula": "单首完整绘本 = 15页；启用打卡补页 = 16页",
+      "example": "1首诗 = 16张图"
+    },
+    "bleed_suggestion": "如需专业印刷，建议四周预留3mm出血。",
+    "safe_margin_suggestion": "重要文字距离裁切边至少8-10mm。",
+    "image_resolution_suggestion": "用于打印的插图建议使用高清图，优先保证人物和文字区域清晰。",
+    "font_suggestion": "正文使用圆润、清晰、适合儿童阅读的字体；标题可以更童趣，但不要影响识别。",
+    "color_suggestion": "使用柔和低饱和色，避免大面积刺眼高饱和颜色。",
+    "paper_suggestion": "家庭打印可用较厚哑光纸；正式装订可用铜版纸、哑粉纸或高白道林纸。",
+    "export_notes": "导出 PDF 时建议每页单独成页，不要把跨页内容压缩到同一页。"
+  },
+  "print_production_notes": [
+    "每页单独成页，不把跨页内容压缩到同一页。",
+    "重要文字距离裁切边至少8-10mm。",
+    "专业印刷建议四周预留3mm出血。",
+    "封面和封底可使用更厚纸张。",
+    "不生成真实二维码，只保留二维码占位区。",
+    "不出现虚假出版信息、ISBN、出版社、地址、电话。"
+  ]
+}

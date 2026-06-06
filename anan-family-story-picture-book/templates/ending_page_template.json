@@ -1,0 +1,25 @@
+{
+  "page_type": "ending_page",
+  "ending_title": "故事读完啦",
+  "ending_message": "今天，安安和家人一起走进了一个温暖的小故事。",
+  "review_points": ["你看见了什么？", "你最喜欢谁？", "你想和谁再读一次？"],
+  "parent_child_questions": [
+    "安安最喜欢故事里的哪一页？",
+    "如果你也在故事里，你还想做什么？",
+    "下次想和谁一起读新故事呢？"
+  ],
+  "encouragement": "慢慢读、慢慢看，每一次想象都很珍贵。",
+  "illustration_prompt": "",
+  "final_ending_page_image_prompt": "",
+  "image_asset": {
+    "status": "pending",
+    "source": "",
+    "asset_path": "",
+    "asset_url": "",
+    "asset_ref": "",
+    "text_in_image": true,
+    "generation_prompt": "",
+    "review_notes": ""
+  },
+  "print_notes": ""
+}

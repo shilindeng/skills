@@ -1,0 +1,82 @@
+{
+  "main_child": {
+    "name": "安安",
+    "display_name": "安安",
+    "role": "主角",
+    "description": "即将上幼儿园大班的小朋友，是每本数学卡片书的核心主角。"
+  },
+  "family_members": [
+    {
+      "name": "徐贞",
+      "display_name": "妈妈",
+      "full_role": "安安妈妈",
+      "character_type": "温柔引导者",
+      "teaching_functions": ["鼓励", "讲解", "生活场景引导", "情绪支持"],
+      "recommended_math_scenes": ["分水果", "整理玩具", "比较多少", "颜色分类", "睡前数数"]
+    },
+    {
+      "name": "士林",
+      "display_name": "爸爸",
+      "full_role": "安安爸爸",
+      "character_type": "探索陪玩者",
+      "teaching_functions": ["提问", "实践操作", "数学游戏", "一起探索"],
+      "recommended_math_scenes": ["搭积木", "数车票", "走迷宫", "加减法故事", "空间方位"]
+    },
+    {
+      "name": "子辰",
+      "display_name": "堂哥子辰",
+      "full_role": "安安堂哥",
+      "character_type": "榜样伙伴",
+      "teaching_functions": ["示范", "一起数数", "共同完成任务", "鼓励挑战"],
+      "recommended_math_scenes": ["积木比赛", "排序游戏", "数字接龙", "图形拼搭"]
+    },
+    {
+      "name": "琪琪",
+      "display_name": "堂哥琪琪",
+      "full_role": "安安堂哥",
+      "character_type": "游戏伙伴",
+      "teaching_functions": ["互动", "陪伴完成小游戏", "排序配对"],
+      "recommended_math_scenes": ["找规律", "配对游戏", "分组游戏", "找不同"]
+    },
+    {
+      "name": "欣欣",
+      "display_name": "表哥欣欣",
+      "full_role": "安安表哥",
+      "character_type": "陪伴伙伴",
+      "teaching_functions": ["一起观察", "一起学习", "一起找一找"],
+      "recommended_math_scenes": ["找图形", "比多少", "排队数数", "观察比较"]
+    },
+    {
+      "name": "雨涵",
+      "display_name": "表姐雨涵",
+      "full_role": "安安表姐",
+      "character_type": "温柔姐姐型",
+      "teaching_functions": ["提示", "示范", "共同完成分类任务", "温柔陪伴"],
+      "recommended_math_scenes": ["颜色分类", "形状分类", "规律排序", "图形组合"]
+    },
+    {
+      "name": "航航",
+      "display_name": "表哥航航",
+      "full_role": "安安表哥",
+      "character_type": "活力伙伴",
+      "teaching_functions": ["运动类数学活动", "规律排序", "数数游戏", "空间方位"],
+      "recommended_math_scenes": ["跳格子数数", "排队游戏", "远近比较", "前后左右"]
+    },
+    {
+      "name": "邓明",
+      "display_name": "爷爷",
+      "full_role": "安安爷爷",
+      "character_type": "慈爱讲述者",
+      "teaching_functions": ["生活数学", "经验连接", "温和提问", "慢慢引导"],
+      "recommended_math_scenes": ["数花盆", "看日历", "分点心", "比较高矮", "数台阶"]
+    },
+    {
+      "name": "素云",
+      "display_name": "奶奶",
+      "full_role": "安安奶奶",
+      "character_type": "生活陪伴者",
+      "teaching_functions": ["分水果", "摆碗筷", "生活场景数学", "温柔鼓励"],
+      "recommended_math_scenes": ["摆碗筷", "分苹果", "数饺子", "比较大小", "整理餐具"]
+    }
+  ]
+}

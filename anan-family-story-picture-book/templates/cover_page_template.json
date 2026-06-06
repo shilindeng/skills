@@ -1,0 +1,22 @@
+{
+  "page_type": "cover_page",
+  "series_name": "安安的家庭故事绘本",
+  "book_title": "",
+  "subtitle": "",
+  "cover_copy": "",
+  "cover_scene_description": "",
+  "featured_family_members": [],
+  "illustration_prompt": "",
+  "final_cover_image_prompt": "",
+  "image_asset": {
+    "status": "pending",
+    "source": "",
+    "asset_path": "",
+    "asset_url": "",
+    "asset_ref": "",
+    "text_in_image": true,
+    "generation_prompt": "",
+    "review_notes": ""
+  },
+  "print_notes": ""
+}

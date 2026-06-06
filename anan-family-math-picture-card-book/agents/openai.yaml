@@ -1,0 +1,4 @@
+interface:
+  display_name: "安安家庭数学卡片书"
+  short_description: "为安安生成带文字数字的最终数学卡片图"
+  default_prompt: "Use $anan-family-math-picture-card-book to create printable final math card images for 安安 with text, numbers, equations, explanations, and direct Codex App image generation."

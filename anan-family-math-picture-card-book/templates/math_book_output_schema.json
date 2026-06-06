@@ -1,0 +1,67 @@
+{
+  "title": "",
+  "subtitle": "",
+  "age_range": "",
+  "grade_stage": "",
+  "math_topic": "",
+  "learning_goal": "",
+  "display_mode": "",
+  "image_generation_mode": "final_card_image",
+  "card_side_mode": "front_and_back",
+  "include_answer_in_image": false,
+  "child_character": {},
+  "family_character_system": {},
+  "featured_family_members": [],
+  "visual_style": {},
+  "image_generation": {
+    "required": true,
+    "source": "codex_app",
+    "mode": "final_card_image",
+    "card_side_mode": "front_and_back",
+    "completion_rule": "必须直接生成最终卡片成品图；图片中必须包含标题、数字、题目文字、算式、图文解释和亲子引导文字。image_prompt 只作为 illustration_only 模式备用记录，不能替代 final_front_image_prompt 和 final_back_image_prompt。"
+  },
+  "image_assets": [],
+  "cover_page": {},
+  "title_copyright_page": {},
+  "gift_dedication_page": {},
+  "family_intro_page": {},
+  "math_cards": [
+    {
+      "card_id": "MATH-001",
+      "topic": "",
+      "title": "",
+      "featured_family_member": "",
+      "learning_goal": "",
+      "scene_text": "",
+      "question": "",
+      "answer": "",
+      "math_expression": "",
+      "front_card_text": {
+        "title_text": "",
+        "question_text": "",
+        "number_labels": [],
+        "equation_text": "",
+        "child_task_text": ""
+      },
+      "back_card_text": {
+        "answer_text": "",
+        "explanation_text": "",
+        "equation_text": "",
+        "parent_prompt_text": "",
+        "encouragement_text": ""
+      },
+      "final_front_image_prompt": "",
+      "final_back_image_prompt": "",
+      "image_prompt": "",
+      "text_rendering_notes": "",
+      "print_notes": ""
+    }
+  ],
+  "family_activity_page": {},
+  "progress_record_page": {},
+  "ending_page": {},
+  "back_cover_page": {},
+  "print_book_structure": {},
+  "parent_guide": {},
+  "safety_notes": []
+}

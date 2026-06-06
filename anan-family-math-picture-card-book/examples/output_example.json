@@ -1,0 +1,817 @@
+﻿{
+    "title":  "安安的小兔子数学卡",
+    "subtitle":  "和家人一起数一数、比一比、玩一玩",
+    "age_range":  "5-6岁",
+    "grade_stage":  "幼儿园大班",
+    "math_topic":  "10以内加减法",
+    "learning_goal":  "通过图片理解数量合并和减少",
+    "display_mode":  "family_private_print",
+    "child_character":  {
+                            "child_name":  "安安",
+                            "age":  5,
+                            "role":  "主角",
+                            "personality":  [
+                                                "活泼",
+                                                "好奇",
+                                                "爱玩",
+                                                "喜欢被家人陪伴"
+                                            ],
+                            "learning_style":  "通过图片、游戏、生活场景和亲子互动学习"
+                        },
+    "family_character_system":  {
+                                    "main_child":  "安安",
+                                    "selected_members":  [
+                                                             {
+                                                                 "display_name":  "爸爸",
+                                                                 "full_name":  "士林",
+                                                                 "role_in_book":  "数学游戏伙伴"
+                                                             },
+                                                             {
+                                                                 "display_name":  "奶奶",
+                                                                 "full_name":  "素云",
+                                                                 "role_in_book":  "生活数学陪伴者"
+                                                             },
+                                                             {
+                                                                 "display_name":  "表姐雨涵",
+                                                                 "full_name":  "雨涵",
+                                                                 "role_in_book":  "分类和规律小伙伴"
+                                                             }
+                                                         ],
+                                    "usage_rule":  "家人只做陪伴和引导，不批评、不催促、不比较。"
+                                },
+    "featured_family_members":  [
+                                    "爸爸士林",
+                                    "奶奶素云",
+                                    "表姐雨涵"
+                                ],
+    "visual_style":  {
+                         "style_name":  "温馨水彩儿童数学卡片风格",
+                         "notes":  "画面简洁、柔和、明亮，数学物品清晰可数，保留留白，适合打印。"
+                     },
+    "image_generation":  {
+                             "required":  true,
+                             "source":  "codex_app",
+                             "completion_rule":  "必须直接生成最终卡片成品图；图片中必须包含标题、数字、题目文字、算式、图文解释和亲子引导文字。image_prompt 只作为 illustration_only 模式备用记录，不能替代 final_front_image_prompt 和 final_back_image_prompt。",
+                             "mode":  "final_card_image",
+                             "card_side_mode":  "front_and_back"
+                         },
+    "image_assets":  [
+                         {
+                             "page_or_card_id":  "cover_page",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/cover_page",
+                             "notes":  "封面图示例引用"
+                         },
+                         {
+                             "page_or_card_id":  "family_intro_page",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/family_intro_page",
+                             "notes":  "家庭角色页图示例引用"
+                         },
+                         {
+                             "page_or_card_id":  "MATH-001",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/MATH-001",
+                             "notes":  "数学卡1图片示例引用"
+                         },
+                         {
+                             "page_or_card_id":  "MATH-002",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/MATH-002",
+                             "notes":  "数学卡2图片示例引用"
+                         },
+                         {
+                             "page_or_card_id":  "MATH-003",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/MATH-003",
+                             "notes":  "数学卡3图片示例引用"
+                         },
+                         {
+                             "page_or_card_id":  "MATH-004",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/MATH-004",
+                             "notes":  "数学卡4图片示例引用"
+                         },
+                         {
+                             "page_or_card_id":  "MATH-005",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/MATH-005",
+                             "notes":  "数学卡5图片示例引用"
+                         },
+                         {
+                             "page_or_card_id":  "MATH-006",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/MATH-006",
+                             "notes":  "数学卡6图片示例引用"
+                         },
+                         {
+                             "page_or_card_id":  "MATH-007",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/MATH-007",
+                             "notes":  "数学卡7图片示例引用"
+                         },
+                         {
+                             "page_or_card_id":  "MATH-008",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/MATH-008",
+                             "notes":  "数学卡8图片示例引用"
+                         },
+                         {
+                             "page_or_card_id":  "ending_page",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/ending_page",
+                             "notes":  "结尾页图示例引用"
+                         },
+                         {
+                             "page_or_card_id":  "back_cover_page",
+                             "status":  "generated",
+                             "source":  "codex_app",
+                             "asset_ref":  "codex_app_image://example/back_cover_page",
+                             "notes":  "封底图示例引用"
+                         }
+                     ],
+    "cover_page":  {
+                       "page_type":  "cover_page",
+                       "series_name":  "安安的家庭数学卡片书",
+                       "book_title":  "安安的小兔子数学卡",
+                       "subtitle":  "和家人一起数一数、比一比、玩一玩",
+                       "child_display_name":  "安安",
+                       "math_topic":  "10以内加减法",
+                       "cover_copy":  "这是一份送给安安的数学学习礼物。",
+                       "featured_family_members":  [
+                                                       "爸爸士林",
+                                                       "奶奶素云",
+                                                       "表姐雨涵"
+                                                   ],
+                       "image_prompt":  "温馨水彩儿童数学卡片封面，5岁小女孩安安的卡通形象穿粉色连衣裙，和爸爸、奶奶、表姐雨涵一起坐在小桌旁，桌上有小兔子、积木、胡萝卜和数字卡片，画面明亮温暖，大面积留白，适合A5或方形小册子封面，不包含复杂文字，不包含真实人物照片，不包含危险元素。",
+                       "image_asset":  {
+                                           "status":  "generated",
+                                           "source":  "codex_app",
+                                           "asset_ref":  "codex_app_image://example/cover_page",
+                                           "asset_path":  "",
+                                           "asset_url":  "",
+                                           "notes":  "封面图示例引用"
+                                       },
+                       "print_notes":  "封面标题醒目，保留标题区和副标题区。"
+                   },
+    "title_copyright_page":  {
+                                 "page_type":  "title_copyright_page",
+                                 "book_title":  "安安的小兔子数学卡",
+                                 "series_name":  "安安的家庭数学卡片书",
+                                 "created_for":  "为安安创作的专属数学图片卡片书",
+                                 "reading_age":  "适合幼儿园大班亲子共读",
+                                 "creation_note":  "本册通过图片、游戏和家庭生活场景，帮助安安理解数学。",
+                                 "usage_note":  "建议家长陪孩子慢慢看、数一数、摆一摆、说一说。",
+                                 "privacy_note":  "本册为家庭私印版本，不包含学校、住址、电话等隐私信息。",
+                                 "parent_note":  "不要求一次学会，开心参与比答对更重要。",
+                                 "print_notes":  "不写出版社、ISBN或正式出版信息。"
+                             },
+    "gift_dedication_page":  {
+                                 "page_type":  "gift_dedication_page",
+                                 "title":  "送给安安的话",
+                                 "message":  "亲爱的安安，愿你在小兔子、积木、数字和家人的陪伴里，慢慢发现数学原来这么有趣。",
+                                 "from_text":  "爱你的家人",
+                                 "signature_placeholder":  "家人签名：__________",
+                                 "date_placeholder":  "日期：____年__月__日",
+                                 "print_notes":  "预留手写签名和日期。"
+                             },
+    "family_intro_page":  {
+                              "page_type":  "family_intro_page",
+                              "title":  "陪安安一起玩数学的家人们",
+                              "intro_text":  "数学就在生活里。安安会和家人一起数一数、比一比、分一分、找规律。",
+                              "featured_members":  [
+                                                       {
+                                                           "display_name":  "爸爸",
+                                                           "full_name":  "士林",
+                                                           "role_in_book":  "数学游戏伙伴"
+                                                       },
+                                                       {
+                                                           "display_name":  "奶奶",
+                                                           "full_name":  "素云",
+                                                           "role_in_book":  "生活数学陪伴者"
+                                                       },
+                                                       {
+                                                           "display_name":  "表姐雨涵",
+                                                           "full_name":  "雨涵",
+                                                           "role_in_book":  "分类和规律小伙伴"
+                                                       }
+                                                   ],
+                              "closing_text":  "愿安安在家人的陪伴中，慢慢发现数学的快乐。",
+                              "image_prompt":  "温馨水彩儿童插图，安安站在中间微笑，爸爸士林、奶奶素云和表姐雨涵以卡通头像形式围绕在旁边，每个人手里拿着积木、水果或形状卡，画面简洁温暖，留白充足，适合家庭角色页打印，不包含真实人物照片，不包含隐私信息。",
+                              "image_asset":  {
+                                                  "status":  "generated",
+                                                  "source":  "codex_app",
+                                                  "asset_ref":  "codex_app_image://example/family_intro_page",
+                                                  "asset_path":  "",
+                                                  "asset_url":  "",
+                                                  "notes":  "家庭角色页图示例引用"
+                                              },
+                              "print_notes":  "家庭私印版可显示姓名，公开展示版只显示称呼。"
+                          },
+    "math_cards":  [
+                       {
+                           "card_id":  "MATH-001",
+                           "topic":  "10以内加法",
+                           "title":  "安安的小兔子胡萝卜",
+                           "featured_family_member":  "爸爸",
+                           "learning_goal":  "理解3和2合起来是5",
+                           "scene_text":  "安安给小兔子准备了3根胡萝卜，爸爸又拿来2根。",
+                           "question":  "现在一共有几根胡萝卜？",
+                           "answer":  "5根",
+                           "math_expression":  "3 + 2 = 5",
+                           "card_front":  {
+                                              "front_text":  "数一数，一共有几根胡萝卜？",
+                                              "image_area":  "大图区域",
+                                              "child_task":  "请安安用小手指点一点。"
+                                          },
+                           "card_back":  {
+                                             "answer_text":  "3根加2根，一共有5根。",
+                                             "parent_prompt":  "安安，我们先数左边的3根，再数右边的2根，合起来是多少呢？",
+                                             "extension_game":  "可以拿5块积木，分成3块和2块，再合起来。",
+                                             "encouragement":  "你认真数的样子真棒。"
+                                         },
+                           "parent_prompt":  "安安，我们先数左边的3根，再数右边的2根，合起来是多少呢？",
+                           "extension_game":  "拿5块积木，分成3块和2块，再合起来。",
+                           "encouragement":  "你认真数的样子真棒。",
+                           "image_prompt":  "温馨水彩儿童数学卡片风格，5岁小女孩安安的卡通形象穿粉色连衣裙，坐在小桌子旁，爸爸士林微笑着陪在旁边，桌上左边有3根胡萝卜，右边有2根胡萝卜，一只可爱小兔子在旁边看着，胡萝卜数量清晰可数，两组数量分开明显，画面简洁，背景柔和，大面积留白，适合儿童数学启蒙卡片，不包含复杂文字，不包含真实人物照片，不包含危险元素。",
+                           "image_asset":  {
+                                               "status":  "generated",
+                                               "source":  "codex_app",
+                                               "asset_ref":  "codex_app_image://example/MATH-001",
+                                               "asset_path":  "",
+                                               "asset_url":  "",
+                                               "notes":  "数学卡1图片示例引用",
+                                               "layout_type":  "complete_teaching_card",
+                                               "text_in_image":  true
+                                           },
+                           "print_notes":  "正面只放问题，答案放背面。",
+                           "front_card_text":  {
+                                                   "title_text":  "安安的小兔子胡萝卜",
+                                                   "question_text":  "数一数：一共有几根胡萝卜？",
+                                                   "number_labels":  [
+                                                                         "3根",
+                                                                         "2根"
+                                                                     ],
+                                                   "equation_text":  "3 + 2 = ?",
+                                                   "child_task_text":  "请安安点一点"
+                                               },
+                           "back_card_text":  {
+                                                  "answer_text":  "答案：5根",
+                                                  "explanation_text":  "3根加2根，一共有5根。",
+                                                  "equation_text":  "3 + 2 = 5",
+                                                  "parent_prompt_text":  "先数3根，再数2根。",
+                                                  "encouragement_text":  "认真数一数，真棒！"
+                                              },
+                           "final_front_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片正面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部标题文字必须准确写：“安安的小兔子胡萝卜”。中间主插图：5岁小女孩安安穿粉色连衣裙，坐在小桌子旁，爸爸士林微笑陪在旁边，一只可爱小兔子在桌边。桌子左边有3根胡萝卜，右边有2根胡萝卜，两组胡萝卜分开放置，数量清晰可数。 每组数学物品旁边必须写数字标签：“3根、2根”。底部问题文字必须准确写：“数一数：一共有几根胡萝卜？”。问题下方算式必须准确写：“3 + 2 = ?”。最底部操作提示必须准确写：“请安安点一点”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片正面成品图。",
+                           "final_back_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片背面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部答案文字必须准确写：“答案：5根”。中间算式必须准确写：“3 + 2 = 5”。图文解释文字必须准确写：“3根加2根，一共有5根。”。中间可以配一个小插图：左边画3根小胡萝卜，右边画2根小胡萝卜，中间用加号连接，最后指向5根胡萝卜，数量必须清晰可数。 底部家长提示文字必须准确写：“先数3根，再数2根。”。最底部鼓励语必须准确写：“认真数一数，真棒！”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片背面成品图。",
+                           "text_rendering_notes":  "图片中文字必须完全按 front_card_text 和 back_card_text 生成；如有错字、乱码、数字或算式错误，必须重生成。"
+                       },
+                       {
+                           "card_id":  "MATH-002",
+                           "topic":  "10以内减法",
+                           "title":  "奶奶分苹果",
+                           "featured_family_member":  "奶奶",
+                           "learning_goal":  "理解5拿走1还剩4",
+                           "scene_text":  "奶奶给安安准备了5个苹果，安安把1个苹果放进小篮子里。",
+                           "question":  "桌上还剩几个苹果？",
+                           "answer":  "4个",
+                           "math_expression":  "5 - 1 = 4",
+                           "card_front":  {
+                                              "front_text":  "看一看，桌上还剩几个苹果？",
+                                              "image_area":  "大图区域",
+                                              "child_task":  "请安安先数桌上的苹果。"
+                                          },
+                           "card_back":  {
+                                             "answer_text":  "5个苹果拿走1个，桌上还剩4个。",
+                                             "parent_prompt":  "安安，我们先看原来有5个，再看篮子里拿走了1个，桌上还剩几个？",
+                                             "extension_game":  "在家拿5张纸片当苹果，拿走1张，再数剩下的。",
+                                             "encouragement":  "你慢慢数清楚了，很棒。"
+                                         },
+                           "parent_prompt":  "安安，我们先看原来有5个，再看篮子里拿走了1个，桌上还剩几个？",
+                           "extension_game":  "在家拿5张纸片当苹果，拿走1张，再数剩下的。",
+                           "encouragement":  "你慢慢数清楚了，很棒。",
+                           "image_prompt":  "温馨水彩儿童数学卡片风格，安安和奶奶素云在餐桌旁，桌上原本一排5个红苹果，其中1个苹果已经放进小篮子，桌面上清楚剩下4个苹果，奶奶微笑陪伴，安安正在用手指数苹果，数量关系清楚，画面留白充足，适合打印，不包含复杂文字，不包含真实人物照片，不包含危险元素。",
+                           "image_asset":  {
+                                               "status":  "generated",
+                                               "source":  "codex_app",
+                                               "asset_ref":  "codex_app_image://example/MATH-002",
+                                               "asset_path":  "",
+                                               "asset_url":  "",
+                                               "notes":  "数学卡2图片示例引用",
+                                               "layout_type":  "complete_teaching_card",
+                                               "text_in_image":  true
+                                           },
+                           "print_notes":  "减法关系要让拿走的1个和剩下的4个都清楚。",
+                           "front_card_text":  {
+                                                   "title_text":  "奶奶分苹果",
+                                                   "question_text":  "数一数：还剩几个苹果？",
+                                                   "number_labels":  [
+                                                                         "5个",
+                                                                         "拿走1个"
+                                                                     ],
+                                                   "equation_text":  "5 - 1 = ?",
+                                                   "child_task_text":  "请安安数一数"
+                                               },
+                           "back_card_text":  {
+                                                  "answer_text":  "答案：4个",
+                                                  "explanation_text":  "5个拿走1个，还剩4个。",
+                                                  "equation_text":  "5 - 1 = 4",
+                                                  "parent_prompt_text":  "先数5个，再拿走1个。",
+                                                  "encouragement_text":  "慢慢数，真棒！"
+                                              },
+                           "final_front_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片正面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部标题文字必须准确写：“奶奶分苹果”。中间主插图：安安和奶奶素云在餐桌旁，桌上有5个红苹果，其中1个苹果放进小篮子，桌面上清楚剩下4个苹果。 每组数学物品旁边必须写数字标签：“5个、拿走1个”。底部问题文字必须准确写：“数一数：还剩几个苹果？”。问题下方算式必须准确写：“5 - 1 = ?”。最底部操作提示必须准确写：“请安安数一数”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片正面成品图。",
+                           "final_back_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片背面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部答案文字必须准确写：“答案：4个”。中间算式必须准确写：“5 - 1 = 4”。图文解释文字必须准确写：“5个拿走1个，还剩4个。”。中间可以配一个小插图：画5个苹果，其中1个放入小篮子，旁边显示剩下4个苹果，数量必须清晰可数。 底部家长提示文字必须准确写：“先数5个，再拿走1个。”。最底部鼓励语必须准确写：“慢慢数，真棒！”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片背面成品图。",
+                           "text_rendering_notes":  "图片中文字必须完全按 front_card_text 和 back_card_text 生成；如有错字、乱码、数字或算式错误，必须重生成。"
+                       },
+                       {
+                           "card_id":  "MATH-003",
+                           "topic":  "10以内加法",
+                           "title":  "爸爸和安安搭积木",
+                           "featured_family_member":  "爸爸",
+                           "learning_goal":  "理解4和3合起来是7",
+                           "scene_text":  "安安搭了4块粉色积木，爸爸又递来3块蓝色积木。",
+                           "question":  "合起来有几块积木？",
+                           "answer":  "7块",
+                           "math_expression":  "4 + 3 = 7",
+                           "card_front":  {
+                                              "front_text":  "粉色和蓝色积木合起来有几块？",
+                                              "image_area":  "大图区域",
+                                              "child_task":  "请安安先数粉色，再数蓝色。"
+                                          },
+                           "card_back":  {
+                                             "answer_text":  "4块粉色积木加3块蓝色积木，一共有7块。",
+                                             "parent_prompt":  "安安，你愿意先数粉色积木，再数蓝色积木吗？",
+                                             "extension_game":  "用家里的积木摆出4块和3块，再合成一堆。",
+                                             "encouragement":  "你会分开数，也会合起来数。"
+                                         },
+                           "parent_prompt":  "安安，你愿意先数粉色积木，再数蓝色积木吗？",
+                           "extension_game":  "用家里的积木摆出4块和3块，再合成一堆。",
+                           "encouragement":  "你会分开数，也会合起来数。",
+                           "image_prompt":  "温馨水彩儿童数学卡片风格，安安和爸爸士林坐在地垫上搭积木，左边清楚摆着4块粉色积木，右边清楚摆着3块蓝色积木，安安正在把两组积木靠近，爸爸微笑陪伴，积木数量清晰可数，背景简单，大面积留白，适合打印，不包含复杂文字，不包含真实人物照片。",
+                           "image_asset":  {
+                                               "status":  "generated",
+                                               "source":  "codex_app",
+                                               "asset_ref":  "codex_app_image://example/MATH-003",
+                                               "asset_path":  "",
+                                               "asset_url":  "",
+                                               "notes":  "数学卡3图片示例引用",
+                                               "layout_type":  "complete_teaching_card",
+                                               "text_in_image":  true
+                                           },
+                           "print_notes":  "两组积木颜色区分明显。",
+                           "front_card_text":  {
+                                                   "title_text":  "爸爸和安安搭积木",
+                                                   "question_text":  "数一数：一共有几块积木？",
+                                                   "number_labels":  [
+                                                                         "4块",
+                                                                         "3块"
+                                                                     ],
+                                                   "equation_text":  "4 + 3 = ?",
+                                                   "child_task_text":  "请安安摆一摆"
+                                               },
+                           "back_card_text":  {
+                                                  "answer_text":  "答案：7块",
+                                                  "explanation_text":  "4块加3块，一共有7块。",
+                                                  "equation_text":  "4 + 3 = 7",
+                                                  "parent_prompt_text":  "先数4块，再数3块。",
+                                                  "encouragement_text":  "会摆会数，真棒！"
+                                              },
+                           "final_front_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片正面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部标题文字必须准确写：“爸爸和安安搭积木”。中间主插图：安安和爸爸士林坐在地垫上搭积木，左边清楚摆4块粉色积木，右边清楚摆3块蓝色积木，两组积木分开放置。 每组数学物品旁边必须写数字标签：“4块、3块”。底部问题文字必须准确写：“数一数：一共有几块积木？”。问题下方算式必须准确写：“4 + 3 = ?”。最底部操作提示必须准确写：“请安安摆一摆”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片正面成品图。",
+                           "final_back_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片背面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部答案文字必须准确写：“答案：7块”。中间算式必须准确写：“4 + 3 = 7”。图文解释文字必须准确写：“4块加3块，一共有7块。”。中间可以配一个小插图：画4块粉色积木加3块蓝色积木，最后合成7块积木，数量必须清晰可数。 底部家长提示文字必须准确写：“先数4块，再数3块。”。最底部鼓励语必须准确写：“会摆会数，真棒！”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片背面成品图。",
+                           "text_rendering_notes":  "图片中文字必须完全按 front_card_text 和 back_card_text 生成；如有错字、乱码、数字或算式错误，必须重生成。"
+                       },
+                       {
+                           "card_id":  "MATH-004",
+                           "topic":  "10以内减法",
+                           "title":  "小兔子吃饼干",
+                           "featured_family_member":  "爸爸",
+                           "learning_goal":  "理解6吃掉2还剩4",
+                           "scene_text":  "盘子里有6块小饼干，小兔子吃掉了2块。",
+                           "question":  "盘子里还剩几块饼干？",
+                           "answer":  "4块",
+                           "math_expression":  "6 - 2 = 4",
+                           "card_front":  {
+                                              "front_text":  "小兔子吃掉2块后，还剩几块？",
+                                              "image_area":  "大图区域",
+                                              "child_task":  "请安安数数盘子里剩下的饼干。"
+                                          },
+                           "card_back":  {
+                                             "answer_text":  "6块饼干吃掉2块，还剩4块。",
+                                             "parent_prompt":  "我们看到吃掉的是2块，再数盘子里还剩几块，好不好？",
+                                             "extension_game":  "用6张小纸片当饼干，拿走2张，再数剩下的。",
+                                             "encouragement":  "你把剩下的数量看清楚了。"
+                                         },
+                           "parent_prompt":  "我们看到吃掉的是2块，再数盘子里还剩几块，好不好？",
+                           "extension_game":  "用6张小纸片当饼干，拿走2张，再数剩下的。",
+                           "encouragement":  "你把剩下的数量看清楚了。",
+                           "image_prompt":  "温馨水彩儿童数学卡片风格，安安坐在桌边看小兔子，盘子里清楚剩下4块圆形饼干，旁边有2块被小兔子吃掉的饼干以小碎屑或旁边提示表现，原来6块、吃掉2块、剩下4块的关系清楚，爸爸在旁边温柔陪伴，画面简洁留白，适合打印，不包含复杂文字，不包含真实人物照片。",
+                           "image_asset":  {
+                                               "status":  "generated",
+                                               "source":  "codex_app",
+                                               "asset_ref":  "codex_app_image://example/MATH-004",
+                                               "asset_path":  "",
+                                               "asset_url":  "",
+                                               "notes":  "数学卡4图片示例引用",
+                                               "layout_type":  "complete_teaching_card",
+                                               "text_in_image":  true
+                                           },
+                           "print_notes":  "不要用夸张吃东西画面，保持安全温和。",
+                           "front_card_text":  {
+                                                   "title_text":  "小兔子吃饼干",
+                                                   "question_text":  "数一数：还剩几块饼干？",
+                                                   "number_labels":  [
+                                                                         "6块",
+                                                                         "吃掉2块"
+                                                                     ],
+                                                   "equation_text":  "6 - 2 = ?",
+                                                   "child_task_text":  "请安安看一看"
+                                               },
+                           "back_card_text":  {
+                                                  "answer_text":  "答案：4块",
+                                                  "explanation_text":  "6块吃掉2块，还剩4块。",
+                                                  "equation_text":  "6 - 2 = 4",
+                                                  "parent_prompt_text":  "先看6块，再拿走2块。",
+                                                  "encouragement_text":  "观察得真仔细！"
+                                              },
+                           "final_front_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片正面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部标题文字必须准确写：“小兔子吃饼干”。中间主插图：安安坐在桌边看小兔子，盘子里原来有6块圆形饼干，小兔子吃掉2块，盘子里清楚剩下4块。 每组数学物品旁边必须写数字标签：“6块、吃掉2块”。底部问题文字必须准确写：“数一数：还剩几块饼干？”。问题下方算式必须准确写：“6 - 2 = ?”。最底部操作提示必须准确写：“请安安看一看”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片正面成品图。",
+                           "final_back_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片背面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部答案文字必须准确写：“答案：4块”。中间算式必须准确写：“6 - 2 = 4”。图文解释文字必须准确写：“6块吃掉2块，还剩4块。”。中间可以配一个小插图：画6块饼干拿走2块，最后剩下4块饼干，数量必须清晰可数。 底部家长提示文字必须准确写：“先看6块，再拿走2块。”。最底部鼓励语必须准确写：“观察得真仔细！”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片背面成品图。",
+                           "text_rendering_notes":  "图片中文字必须完全按 front_card_text 和 back_card_text 生成；如有错字、乱码、数字或算式错误，必须重生成。"
+                       },
+                       {
+                           "card_id":  "MATH-005",
+                           "topic":  "数量比较",
+                           "title":  "粉色积木和蓝色积木",
+                           "featured_family_member":  "表姐雨涵",
+                           "learning_goal":  "比较6块和4块，知道粉色积木更多",
+                           "scene_text":  "安安和表姐雨涵把粉色积木和蓝色积木分成两排。",
+                           "question":  "哪一排积木更多？",
+                           "answer":  "粉色积木更多，多2块",
+                           "math_expression":  "6比4多2",
+                           "card_front":  {
+                                              "front_text":  "比一比，哪一排更多？",
+                                              "image_area":  "大图区域",
+                                              "child_task":  "请安安给两排积木一一对应。"
+                                          },
+                           "card_back":  {
+                                             "answer_text":  "粉色积木有6块，蓝色积木有4块，粉色多2块。",
+                                             "parent_prompt":  "我们把积木一块对一块摆好，看哪边还多出来。",
+                                             "extension_game":  "找两种颜色的积木，摆成两排比一比。",
+                                             "encouragement":  "你会用对齐的方法比较多少。"
+                                         },
+                           "parent_prompt":  "我们把积木一块对一块摆好，看哪边还多出来。",
+                           "extension_game":  "找两种颜色的积木，摆成两排比一比。",
+                           "encouragement":  "你会用对齐的方法比较多少。",
+                           "image_prompt":  "温馨水彩儿童数学卡片风格，安安和表姐雨涵在地垫上摆积木，上排清楚摆着6块粉色积木，下排清楚摆着4块蓝色积木，两排左右对齐，粉色多出的2块明显可见，表姐雨涵温柔示范，背景简洁，留白充足，适合打印，不包含复杂文字，不包含真实人物照片。",
+                           "image_asset":  {
+                                               "status":  "generated",
+                                               "source":  "codex_app",
+                                               "asset_ref":  "codex_app_image://example/MATH-005",
+                                               "asset_path":  "",
+                                               "asset_url":  "",
+                                               "notes":  "数学卡5图片示例引用",
+                                               "layout_type":  "complete_teaching_card",
+                                               "text_in_image":  true
+                                           },
+                           "print_notes":  "两排积木必须对齐，方便比较。",
+                           "front_card_text":  {
+                                                   "title_text":  "粉色积木和蓝色积木",
+                                                   "question_text":  "比一比：哪一排更多？",
+                                                   "number_labels":  [
+                                                                         "6块",
+                                                                         "4块"
+                                                                     ],
+                                                   "equation_text":  "6 比 4 多 ?",
+                                                   "child_task_text":  "请安安对一对"
+                                               },
+                           "back_card_text":  {
+                                                  "answer_text":  "答案：粉色更多",
+                                                  "explanation_text":  "6块比4块多2块。",
+                                                  "equation_text":  "6 比 4 多 2",
+                                                  "parent_prompt_text":  "一块对一块比较。",
+                                                  "encouragement_text":  "会比较，真棒！"
+                                              },
+                           "final_front_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片正面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部标题文字必须准确写：“粉色积木和蓝色积木”。中间主插图：安安和表姐雨涵在地垫上摆积木，上排清楚摆6块粉色积木，下排清楚摆4块蓝色积木，两排左右对齐。 每组数学物品旁边必须写数字标签：“6块、4块”。底部问题文字必须准确写：“比一比：哪一排更多？”。问题下方算式必须准确写：“6 比 4 多 ?”。最底部操作提示必须准确写：“请安安对一对”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片正面成品图。",
+                           "final_back_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片背面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部答案文字必须准确写：“答案：粉色更多”。中间算式必须准确写：“6 比 4 多 2”。图文解释文字必须准确写：“6块比4块多2块。”。中间可以配一个小插图：画上排6块粉色积木、下排4块蓝色积木，一一对应后显示粉色多2块。 底部家长提示文字必须准确写：“一块对一块比较。”。最底部鼓励语必须准确写：“会比较，真棒！”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片背面成品图。",
+                           "text_rendering_notes":  "图片中文字必须完全按 front_card_text 和 back_card_text 生成；如有错字、乱码、数字或算式错误，必须重生成。"
+                       },
+                       {
+                           "card_id":  "MATH-006",
+                           "topic":  "数量比较",
+                           "title":  "给小兔子分盘子",
+                           "featured_family_member":  "奶奶",
+                           "learning_goal":  "理解一一对应和一样多",
+                           "scene_text":  "安安给4只小兔子准备4个小盘子。",
+                           "question":  "小兔子和盘子一样多吗？",
+                           "answer":  "一样多",
+                           "math_expression":  "4只小兔子 = 4个盘子",
+                           "card_front":  {
+                                              "front_text":  "每只小兔子都有一个盘子吗？",
+                                              "image_area":  "大图区域",
+                                              "child_task":  "请安安把小兔子和盘子连一连。"
+                                          },
+                           "card_back":  {
+                                             "answer_text":  "4只小兔子配4个盘子，正好一样多。",
+                                             "parent_prompt":  "我们给每只小兔子找一个盘子，看看有没有多出来或少一个。",
+                                             "extension_game":  "用玩具和纸片做一一对应配对。",
+                                             "encouragement":  "你配得很仔细。"
+                                         },
+                           "parent_prompt":  "我们给每只小兔子找一个盘子，看看有没有多出来或少一个。",
+                           "extension_game":  "用玩具和纸片做一一对应配对。",
+                           "encouragement":  "你配得很仔细。",
+                           "image_prompt":  "温馨水彩儿童数学卡片风格，安安和奶奶素云在餐桌旁，画面左侧有4只可爱小兔子，右侧有4个小盘子，每只小兔子旁边对应一个盘子，一一对应关系清楚，数量清晰可数，奶奶微笑陪伴，背景简洁，大面积留白，适合打印，不包含复杂文字，不包含真实人物照片。",
+                           "image_asset":  {
+                                               "status":  "generated",
+                                               "source":  "codex_app",
+                                               "asset_ref":  "codex_app_image://example/MATH-006",
+                                               "asset_path":  "",
+                                               "asset_url":  "",
+                                               "notes":  "数学卡6图片示例引用",
+                                               "layout_type":  "complete_teaching_card",
+                                               "text_in_image":  true
+                                           },
+                           "print_notes":  "小兔子和盘子要一一对应排列。",
+                           "front_card_text":  {
+                                                   "title_text":  "给小兔子分盘子",
+                                                   "question_text":  "看一看：一样多吗？",
+                                                   "number_labels":  [
+                                                                         "4只",
+                                                                         "4个"
+                                                                     ],
+                                                   "equation_text":  "4 = 4",
+                                                   "child_task_text":  "请安安连一连"
+                                               },
+                           "back_card_text":  {
+                                                  "answer_text":  "答案：一样多",
+                                                  "explanation_text":  "4只小兔配4个盘子。",
+                                                  "equation_text":  "4只 = 4个",
+                                                  "parent_prompt_text":  "每只小兔配一个盘。",
+                                                  "encouragement_text":  "配得很仔细！"
+                                              },
+                           "final_front_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片正面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部标题文字必须准确写：“给小兔子分盘子”。中间主插图：安安和奶奶素云在餐桌旁，左侧有4只可爱小兔子，右侧有4个小盘子，每只小兔子旁边对应一个盘子。 每组数学物品旁边必须写数字标签：“4只、4个”。底部问题文字必须准确写：“看一看：一样多吗？”。问题下方算式必须准确写：“4 = 4”。最底部操作提示必须准确写：“请安安连一连”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片正面成品图。",
+                           "final_back_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片背面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部答案文字必须准确写：“答案：一样多”。中间算式必须准确写：“4只 = 4个”。图文解释文字必须准确写：“4只小兔配4个盘子。”。中间可以配一个小插图：画4只小兔子和4个盘子一一对应，数量必须清晰可数。 底部家长提示文字必须准确写：“每只小兔配一个盘。”。最底部鼓励语必须准确写：“配得很仔细！”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片背面成品图。",
+                           "text_rendering_notes":  "图片中文字必须完全按 front_card_text 和 back_card_text 生成；如有错字、乱码、数字或算式错误，必须重生成。"
+                       },
+                       {
+                           "card_id":  "MATH-007",
+                           "topic":  "规律排序",
+                           "title":  "粉色圆形和蓝色方形",
+                           "featured_family_member":  "表姐雨涵",
+                           "learning_goal":  "识别AB交替规律",
+                           "scene_text":  "表姐雨涵和安安一起摆形状：粉色圆形、蓝色方形、粉色圆形、蓝色方形。",
+                           "question":  "下一个应该是什么？",
+                           "answer":  "粉色圆形",
+                           "math_expression":  "ABAB后接A",
+                           "card_front":  {
+                                              "front_text":  "看规律，下一个是什么？",
+                                              "image_area":  "大图区域",
+                                              "child_task":  "请安安先说一说前面的顺序。"
+                                          },
+                           "card_back":  {
+                                             "answer_text":  "规律是粉色圆形、蓝色方形交替，下一个是粉色圆形。",
+                                             "parent_prompt":  "我们一起轻轻读一遍：圆形、方形、圆形、方形，后面轮到谁？",
+                                             "extension_game":  "用两种颜色的积木摆ABAB规律。",
+                                             "encouragement":  "你发现了重复出现的小秘密。"
+                                         },
+                           "parent_prompt":  "我们一起轻轻读一遍：圆形、方形、圆形、方形，后面轮到谁？",
+                           "extension_game":  "用两种颜色的积木摆ABAB规律。",
+                           "encouragement":  "你发现了重复出现的小秘密。",
+                           "image_prompt":  "温馨水彩儿童数学卡片风格，安安和表姐雨涵在桌上摆形状卡，形状从左到右清楚排列为粉色圆形、蓝色方形、粉色圆形、蓝色方形，末尾留出一个空位，安安正在观察规律，表姐雨涵温柔提示，背景简洁，形状颜色明显，留白充足，适合打印，不包含复杂文字，不包含真实人物照片。",
+                           "image_asset":  {
+                                               "status":  "generated",
+                                               "source":  "codex_app",
+                                               "asset_ref":  "codex_app_image://example/MATH-007",
+                                               "asset_path":  "",
+                                               "asset_url":  "",
+                                               "notes":  "数学卡7图片示例引用",
+                                               "layout_type":  "complete_teaching_card",
+                                               "text_in_image":  true
+                                           },
+                           "print_notes":  "规律排列要横向清晰，末尾留空位。",
+                           "front_card_text":  {
+                                                   "title_text":  "粉色圆形和蓝色方形",
+                                                   "question_text":  "找规律：下一个是什么？",
+                                                   "number_labels":  [
+                                                                         "圆形",
+                                                                         "方形"
+                                                                     ],
+                                                   "equation_text":  "○ □ ○ □ ?",
+                                                   "child_task_text":  "请安安说一说"
+                                               },
+                           "back_card_text":  {
+                                                  "answer_text":  "答案：粉色圆形",
+                                                  "explanation_text":  "圆形和方形轮流出现。",
+                                                  "equation_text":  "○ □ ○ □ ○",
+                                                  "parent_prompt_text":  "先读一遍规律。",
+                                                  "encouragement_text":  "发现规律，真棒！"
+                                              },
+                           "final_front_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片正面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部标题文字必须准确写：“粉色圆形和蓝色方形”。中间主插图：安安和表姐雨涵在桌上摆形状卡，从左到右清楚排列为粉色圆形、蓝色方形、粉色圆形、蓝色方形，末尾留一个问号位置。 每组数学物品旁边必须写数字标签：“圆形、方形”。底部问题文字必须准确写：“找规律：下一个是什么？”。问题下方算式必须准确写：“○ □ ○ □ ?”。最底部操作提示必须准确写：“请安安说一说”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片正面成品图。",
+                           "final_back_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片背面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部答案文字必须准确写：“答案：粉色圆形”。中间算式必须准确写：“○ □ ○ □ ○”。图文解释文字必须准确写：“圆形和方形轮流出现。”。中间可以配一个小插图：画粉色圆形和蓝色方形交替排列，最后补上粉色圆形。 底部家长提示文字必须准确写：“先读一遍规律。”。最底部鼓励语必须准确写：“发现规律，真棒！”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片背面成品图。",
+                           "text_rendering_notes":  "图片中文字必须完全按 front_card_text 和 back_card_text 生成；如有错字、乱码、数字或算式错误，必须重生成。"
+                       },
+                       {
+                           "card_id":  "MATH-008",
+                           "topic":  "空间方位",
+                           "title":  "小兔子在盒子里面还是外面",
+                           "featured_family_member":  "爸爸",
+                           "learning_goal":  "理解里外方位",
+                           "scene_text":  "安安看到一只小兔子坐在玩具盒里面，另一只小兔子站在盒子外面。",
+                           "question":  "哪只小兔子在盒子里面？",
+                           "answer":  "坐在盒子里的小兔子",
+                           "math_expression":  "方位：里面 / 外面",
+                           "card_front":  {
+                                              "front_text":  "找一找，哪只小兔子在盒子里面？",
+                                              "image_area":  "大图区域",
+                                              "child_task":  "请安安指一指里面和外面。"
+                                          },
+                           "card_back":  {
+                                             "answer_text":  "坐在盒子里的小兔子在里面，站在盒子旁边的小兔子在外面。",
+                                             "parent_prompt":  "我们先找盒子，再看谁在盒子里面，谁在盒子外面。",
+                                             "extension_game":  "把一个玩具放进盒子里，再拿到盒子外面，说一说里面和外面。",
+                                             "encouragement":  "你能看清楚位置了。"
+                                         },
+                           "parent_prompt":  "我们先找盒子，再看谁在盒子里面，谁在盒子外面。",
+                           "extension_game":  "把一个玩具放进盒子里，再拿到盒子外面，说一说里面和外面。",
+                           "encouragement":  "你能看清楚位置了。",
+                           "image_prompt":  "温馨水彩儿童数学卡片风格，安安和爸爸士林在客厅地垫旁，画面中央有一个打开的玩具盒，一只小兔子清楚坐在盒子里面，另一只小兔子清楚站在盒子外面，安安正在用手指出里面的小兔子，爸爸微笑陪伴，里外关系明显，背景简洁，留白充足，适合打印，不包含复杂文字，不包含真实人物照片，不包含危险元素。",
+                           "image_asset":  {
+                                               "status":  "generated",
+                                               "source":  "codex_app",
+                                               "asset_ref":  "codex_app_image://example/MATH-008",
+                                               "asset_path":  "",
+                                               "asset_url":  "",
+                                               "notes":  "数学卡8图片示例引用",
+                                               "layout_type":  "complete_teaching_card",
+                                               "text_in_image":  true
+                                           },
+                           "print_notes":  "盒子边界要清楚，里面和外面要一眼能分辨。",
+                           "front_card_text":  {
+                                                   "title_text":  "小兔子在盒子里面还是外面",
+                                                   "question_text":  "找一找：哪只在里面？",
+                                                   "number_labels":  [
+                                                                         "里面",
+                                                                         "外面"
+                                                                     ],
+                                                   "equation_text":  "里面 / 外面",
+                                                   "child_task_text":  "请安安指一指"
+                                               },
+                           "back_card_text":  {
+                                                  "answer_text":  "答案：盒子里的小兔",
+                                                  "explanation_text":  "一只在里面，一只在外面。",
+                                                  "equation_text":  "里面 / 外面",
+                                                  "parent_prompt_text":  "先找盒子的位置。",
+                                                  "encouragement_text":  "看得真清楚！"
+                                              },
+                           "final_front_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片正面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部标题文字必须准确写：“小兔子在盒子里面还是外面”。中间主插图：安安和爸爸士林在客厅地垫旁，画面中央有一个打开的玩具盒，一只小兔子清楚坐在盒子里面，另一只小兔子站在盒子外面。 每组数学物品旁边必须写数字标签：“里面、外面”。底部问题文字必须准确写：“找一找：哪只在里面？”。问题下方算式必须准确写：“里面 / 外面”。最底部操作提示必须准确写：“请安安指一指”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片正面成品图。",
+                           "final_back_image_prompt":  "生成一张可直接打印的竖版 A5 儿童数学卡片背面成品图，温馨水彩儿童数学卡片风格，白色和浅粉色背景，圆角卡片边框，大面积留白，字体圆润清晰。顶部答案文字必须准确写：“答案：盒子里的小兔”。中间算式必须准确写：“里面 / 外面”。图文解释文字必须准确写：“一只在里面，一只在外面。”。中间可以配一个小插图：画一个玩具盒，一只小兔子在盒子里面，另一只在盒子外面，位置关系明显。 底部家长提示文字必须准确写：“先找盒子的位置。”。最底部鼓励语必须准确写：“看得真清楚！”。所有中文、数字、算式必须清晰可读，不能有错别字，不能有乱码，不能添加其他文字，不能出现英文，不能改变数字和算式。文字和插图分区清楚，不要互相遮挡。不包含真实儿童照片，不包含危险行为，不包含学校、住址、电话等隐私信息。最终效果：一张完整的、可直接打印的儿童数学卡片背面成品图。",
+                           "text_rendering_notes":  "图片中文字必须完全按 front_card_text 和 back_card_text 生成；如有错字、乱码、数字或算式错误，必须重生成。"
+                       }
+                   ],
+    "family_activity_page":  {
+                                 "page_type":  "family_activity_page",
+                                 "title":  "和家人一起玩一玩",
+                                 "activities":  [
+                                                    "和奶奶一起数一数今天餐桌上有几个碗。",
+                                                    "和爸爸一起把5块积木分成2堆。",
+                                                    "和表姐雨涵一起找一找家里有哪些圆形物品。"
+                                                ],
+                                 "parent_note":  "每次只玩1-2个小任务，轻松完成就很好。",
+                                 "print_notes":  "活动页可以预留贴纸或打勾区域。"
+                             },
+    "progress_record_page":  {
+                                 "page_type":  "progress_record_page",
+                                 "title":  "安安的数学小打卡",
+                                 "checklist":  [
+                                                   "我数一数了",
+                                                   "我比一比了",
+                                                   "我分一分了",
+                                                   "我说出了自己的想法"
+                                               ],
+                                 "drawing_area":  "请安安画一画今天最喜欢的数学卡片。",
+                                 "parent_note_area":  "家长记录：__________",
+                                 "print_notes":  "不设置分数、排名或合格评价。"
+                             },
+    "ending_page":  {
+                        "page_type":  "ending_page",
+                        "ending_title":  "今天玩完啦",
+                        "ending_message":  "今天，安安和家人一起数了数、比了比、想了想，数学变成了好玩的小游戏。",
+                        "review_points":  [
+                                              "合起来是多少",
+                                              "拿走后还剩多少",
+                                              "数一数每一个"
+                                          ],
+                        "parent_child_questions":  [
+                                                       "你最喜欢哪一张卡片？",
+                                                       "你想和谁再玩一次数学游戏？",
+                                                       "你还想数一数家里的什么东西？"
+                                                   ],
+                        "encouragement":  "慢慢来，每一次观察和尝试都很棒。",
+                        "image_prompt":  "温馨水彩儿童数学卡片结尾页，安安抱着小兔子玩偶，旁边有几块积木和小贴纸，爸爸、奶奶、表姐雨涵在旁边微笑，氛围轻松温暖，画面简洁，留白充足，适合打印，不包含复杂文字，不包含真实人物照片。",
+                        "image_asset":  {
+                                            "status":  "generated",
+                                            "source":  "codex_app",
+                                            "asset_ref":  "codex_app_image://example/ending_page",
+                                            "asset_path":  "",
+                                            "asset_url":  "",
+                                            "notes":  "结尾页图示例引用"
+                                        },
+                        "print_notes":  "结尾页要有完成感，不像考试总结。"
+                    },
+    "back_cover_page":  {
+                            "page_type":  "back_cover_page",
+                            "series_name":  "安安的家庭数学卡片书",
+                            "back_cover_title":  "下一次，我们继续一起玩数学",
+                            "back_cover_copy":  "数学藏在积木里，藏在水果里，也藏在家人每天的陪伴里。",
+                            "this_book_review":  "这一册，安安和家人一起学习了10以内加减法。",
+                            "next_book_hint":  "下一本可以试试：图形和空间。",
+                            "parent_signature_area":  "亲子共读日期：____年__月__日  家长签名：________",
+                            "optional_qr_placeholder":  "二维码预留区：可放电子版、朗读音频或更多学习内容入口",
+                            "image_prompt":  "温馨水彩儿童数学卡片封底，柔和背景，小兔子、积木、苹果和简单形状围成小边框，中间留出签名和日期区域，画面安静温暖，适合打印，不包含真实二维码，不包含复杂文字，不包含真实人物照片。",
+                            "image_asset":  {
+                                                "status":  "generated",
+                                                "source":  "codex_app",
+                                                "asset_ref":  "codex_app_image://example/back_cover_page",
+                                                "asset_path":  "",
+                                                "asset_url":  "",
+                                                "notes":  "封底图示例引用"
+                                            },
+                            "print_notes":  "二维码只是占位符，不生成真实二维码。"
+                        },
+    "print_book_structure":  {
+                                 "book_format":  "printable_math_picture_card_book",
+                                 "recommended_size":  "A5 或 210mm x 210mm 方形小册子",
+                                 "orientation":  "portrait 或 square",
+                                 "default_page_count":  16,
+                                 "binding_suggestion":  "骑马钉、胶装或环装",
+                                 "page_order":  [
+                                                    "cover_page",
+                                                    "title_copyright_page",
+                                                    "gift_dedication_page",
+                                                    "family_intro_page",
+                                                    "math_card_page_1",
+                                                    "math_card_page_2",
+                                                    "math_card_page_3",
+                                                    "math_card_page_4",
+                                                    "math_card_page_5",
+                                                    "math_card_page_6",
+                                                    "math_card_page_7",
+                                                    "math_card_page_8",
+                                                    "family_activity_page",
+                                                    "progress_record_page",
+                                                    "ending_page",
+                                                    "back_cover_page"
+                                                ],
+                                 "card_layout_options":  [
+                                                             "每页1张大卡，适合小册子",
+                                                             "A4每页4张卡，适合裁剪",
+                                                             "A4每页6张卡，适合小卡片"
+                                                         ],
+                                 "bleed_suggestion":  "如需专业印刷，建议四周预留3mm出血。",
+                                 "safe_margin_suggestion":  "重要文字距离裁切边至少8-10mm。",
+                                 "image_resolution_suggestion":  "用于打印的插图建议高清，物品数量必须清晰可数。",
+                                 "font_suggestion":  "正文使用圆润、清晰、适合儿童阅读的字体。",
+                                 "color_suggestion":  "使用柔和低饱和色，避免大面积刺眼颜色。",
+                                 "paper_suggestion":  "家庭打印可用较厚哑光纸；正式装订可用哑粉纸或高白道林纸。",
+                                 "export_notes":  "导出PDF时建议每页单独成页，不要把跨页内容压缩到同一页。"
+                             },
+    "parent_guide":  {
+                         "usage_time":  "每次10分钟以内，每次1-3张卡即可。",
+                         "tone":  [
+                                      "温柔",
+                                      "简短",
+                                      "引导观察",
+                                      "鼓励表达",
+                                      "不催促",
+                                      "不批评"
+                                  ],
+                         "sample_prompts":  [
+                                                "安安，我们先不着急算，先用小手指一个一个点数，好不好？",
+                                                "你觉得哪一边更多？为什么呢？",
+                                                "这道题可以慢慢想，你愿意先摆一摆吗？"
+                                            ],
+                         "avoid_prompts":  [
+                                               "你怎么又错了？",
+                                               "这么简单都不会？",
+                                               "别人都会了。"
+                                           ]
+                     },
+    "safety_notes":  [
+                         "本册不包含学校、住址、电话等隐私信息。",
+                         "图片只使用卡通形象描述，不生成真实儿童照片。",
+                         "家人角色只做陪伴和引导，不批评、不催促、不比较。",
+                         "数学数量和答案必须保持一致。"
+                     ],
+    "image_generation_mode":  "final_card_image",
+    "card_side_mode":  "front_and_back",
+    "include_answer_in_image":  false
+}

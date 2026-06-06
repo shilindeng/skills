@@ -1,0 +1,4 @@
+interface:
+  display_name: "安安古诗识字生图"
+  short_description: "为安安批量规划10页可打印古诗识字绘本，并检查图片可用性"
+  default_prompt: "Use $child-poem-literacy-imagegen to create a print-ready Codex App batch of 10 poem literacy booklet pages for 安安."

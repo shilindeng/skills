@@ -1,0 +1,7 @@
+interface:
+  display_name: "安安家庭故事绘本"
+  short_description: "用 Codex App 一次生成带文字和插图的安安家庭绘本页"
+  default_prompt: "Use $anan-family-story-picture-book to write a complete story for 安安, then call Codex App image generation to create one-shot printable picture book pages with exact Chinese text and illustrations."
+
+policy:
+  allow_implicit_invocation: true

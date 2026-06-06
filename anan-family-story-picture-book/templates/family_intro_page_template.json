@@ -1,0 +1,26 @@
+{
+  "page_type": "family_intro_page",
+  "title": "陪安安一起走进故事里的家人们",
+  "intro_text": "在这些故事里，安安会和家人一起发现、一起想象、一起成长。",
+  "featured_members": [
+    {
+      "display_name": "妈妈",
+      "full_name": "徐贞",
+      "role_in_book": "温柔陪伴者"
+    }
+  ],
+  "closing_text": "愿每一页故事，都留下安安和家人一起阅读的快乐时光。",
+  "illustration_prompt": "",
+  "final_page_image_prompt": "",
+  "image_asset": {
+    "status": "pending",
+    "source": "",
+    "asset_path": "",
+    "asset_url": "",
+    "asset_ref": "",
+    "text_in_image": true,
+    "generation_prompt": "",
+    "review_notes": ""
+  },
+  "print_notes": ""
+}

@@ -1,0 +1,40 @@
+{
+  "child_name": "安安",
+  "age": 5,
+  "grade_stage": "幼儿园马上大班",
+  "interests": ["小兔子", "粉色", "月亮", "积木"],
+  "batch_generation_mode": "multi_book_batch",
+  "story_count": 3,
+  "shared_character_system": true,
+  "shared_visual_style": true,
+  "display_mode": "family_private_print",
+  "visual_style": "温馨水彩儿童绘本风格",
+  "image_generation_mode": "final_page_image",
+  "include_text_in_image": true,
+  "stories_requested": [
+    {
+      "story_theme": "睡前温暖故事",
+      "story_goal": "建立安全感",
+      "virtue_focus": ["感恩", "安心表达"],
+      "novelty_seed": "月亮小兔子和晚安星星袋",
+      "featured_family_members": ["妈妈", "爷爷"]
+    },
+    {
+      "story_theme": "家庭冒险故事",
+      "story_goal": "鼓励探索与合作",
+      "virtue_focus": ["合作", "分享"],
+      "novelty_seed": "花园小兔子信箱和笑脸地图",
+      "featured_family_members": ["爸爸", "表姐雨涵", "表哥航航"]
+    },
+    {
+      "story_theme": "情绪表达故事",
+      "story_goal": "帮助安安表达委屈和被安慰",
+      "virtue_focus": ["诚实表达", "同理心"],
+      "novelty_seed": "会变轻的心情小云朵",
+      "featured_family_members": ["妈妈", "奶奶"]
+    }
+  ],
+  "page_count": 12,
+  "print_product_type": "多本16页儿童绘本小册子",
+  "output_format": "json_and_markdown"
+}

@@ -1,0 +1,23 @@
+{
+  "page_type": "back_cover_page",
+  "series_name": "安安的家庭故事绘本",
+  "back_cover_title": "下一次，我们再一起走进一个新故事",
+  "back_cover_copy": "故事藏在月亮里，藏在花园里，也藏在家人每天的陪伴里。",
+  "this_book_review": "",
+  "next_book_hint": "",
+  "parent_signature_area": "亲子共读日期：____年__月__日  家长签名：________",
+  "optional_qr_placeholder": "二维码预留区：可放电子版或更多故事入口",
+  "illustration_prompt": "",
+  "final_back_cover_image_prompt": "",
+  "image_asset": {
+    "status": "pending",
+    "source": "",
+    "asset_path": "",
+    "asset_url": "",
+    "asset_ref": "",
+    "text_in_image": true,
+    "generation_prompt": "",
+    "review_notes": ""
+  },
+  "print_notes": ""
+}

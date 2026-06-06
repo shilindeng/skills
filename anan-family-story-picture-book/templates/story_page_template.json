@@ -1,0 +1,33 @@
+{
+  "page_number": 1,
+  "page_type": "story",
+  "page_title": "",
+  "page_text": "",
+  "scene_description": "",
+  "featured_characters": [],
+  "emotion_tone": "",
+  "illustration_prompt": "",
+  "final_page_image_prompt": "",
+  "illustration_asset": {
+    "status": "pending",
+    "source": "",
+    "asset_path": "",
+    "asset_url": "",
+    "asset_ref": "",
+    "text_in_image": false,
+    "generation_prompt": "",
+    "review_notes": ""
+  },
+  "image_asset": {
+    "status": "pending",
+    "source": "codex_app",
+    "asset_path": "",
+    "asset_url": "",
+    "asset_ref": "",
+    "text_in_image": true,
+    "generation_prompt": "",
+    "review_notes": ""
+  },
+  "text_rendering_notes": "",
+  "print_notes": ""
+}

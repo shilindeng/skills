@@ -1,0 +1,25 @@
+{
+  "page_type": "family_intro_page",
+  "title": "陪安安一起玩数学的家人们",
+  "intro_text": "数学就在生活里。安安会和家人一起数一数、比一比、分一分、找规律。",
+  "featured_members": [
+    {
+      "display_name": "爸爸",
+      "full_name": "士林",
+      "role_in_book": "数学游戏伙伴"
+    },
+    {
+      "display_name": "奶奶",
+      "full_name": "素云",
+      "role_in_book": "生活数学陪伴者"
+    },
+    {
+      "display_name": "表姐雨涵",
+      "full_name": "雨涵",
+      "role_in_book": "分类和规律小伙伴"
+    }
+  ],
+  "closing_text": "愿安安在家人的陪伴中，慢慢发现数学的快乐。",
+  "image_prompt": "",
+  "print_notes": ""
+}

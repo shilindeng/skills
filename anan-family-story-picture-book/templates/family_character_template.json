@@ -1,0 +1,82 @@
+{
+  "main_child": {
+    "name": "安安",
+    "display_name": "安安",
+    "role": "主角",
+    "description": "即将上幼儿园大班的小朋友，是每本故事绘本的核心主角。"
+  },
+  "family_members": [
+    {
+      "name": "徐贞",
+      "display_name": "妈妈",
+      "full_role": "安安妈妈",
+      "character_type": "温柔陪伴者",
+      "story_functions": ["安慰", "倾听", "陪读", "轻柔引导", "睡前陪伴"],
+      "recommended_story_scenes": ["睡前故事", "情绪安抚", "家中温暖时刻", "观察月亮", "一起整理东西"]
+    },
+    {
+      "name": "士林",
+      "display_name": "爸爸",
+      "full_role": "安安爸爸",
+      "character_type": "探索陪玩者",
+      "story_functions": ["提问", "陪玩", "一起冒险", "实践鼓励", "发现问题再解决"],
+      "recommended_story_scenes": ["公园探索", "搭积木", "小冒险", "寻找线索", "一起完成任务"]
+    },
+    {
+      "name": "子辰",
+      "display_name": "堂哥子辰",
+      "full_role": "安安堂哥",
+      "character_type": "榜样伙伴",
+      "story_functions": ["示范", "带着一起玩", "鼓励尝试", "共同完成挑战"],
+      "recommended_story_scenes": ["比赛游戏", "寻宝", "搭建游戏", "团队合作"]
+    },
+    {
+      "name": "琪琪",
+      "display_name": "堂哥琪琪",
+      "full_role": "安安堂哥",
+      "character_type": "游戏伙伴",
+      "story_functions": ["互动", "一起玩耍", "共同发现", "轻松搞笑氛围"],
+      "recommended_story_scenes": ["追泡泡", "找不同", "小比赛", "花园游戏"]
+    },
+    {
+      "name": "欣欣",
+      "display_name": "表哥欣欣",
+      "full_role": "安安表哥",
+      "character_type": "陪伴伙伴",
+      "story_functions": ["观察", "陪伴", "一起找线索", "一起完成小任务"],
+      "recommended_story_scenes": ["森林观察", "寻找颜色", "收集小物件", "散步故事"]
+    },
+    {
+      "name": "雨涵",
+      "display_name": "表姐雨涵",
+      "full_role": "安安表姐",
+      "character_type": "温柔姐姐型",
+      "story_functions": ["提醒", "示范", "照顾", "陪伴表达情绪", "一起做手工"],
+      "recommended_story_scenes": ["手工时光", "阅读角", "花园观察", "帮助安安表达感受"]
+    },
+    {
+      "name": "航航",
+      "display_name": "表哥航航",
+      "full_role": "安安表哥",
+      "character_type": "活力伙伴",
+      "story_functions": ["活跃气氛", "运动类游戏", "带动节奏", "空间探索"],
+      "recommended_story_scenes": ["奔跑游戏", "跳房子", "探险路程", "户外寻找"]
+    },
+    {
+      "name": "邓明",
+      "display_name": "爷爷",
+      "full_role": "安安爷爷",
+      "character_type": "慈爱讲述者",
+      "story_functions": ["讲故事", "连接生活经验", "温和解释", "给安安安全感"],
+      "recommended_story_scenes": ["院子里聊天", "讲月亮故事", "看花草", "慢慢散步"]
+    },
+    {
+      "name": "素云",
+      "display_name": "奶奶",
+      "full_role": "安安奶奶",
+      "character_type": "生活陪伴者",
+      "story_functions": ["照顾", "生活陪伴", "温柔鼓励", "让故事更有家的感觉"],
+      "recommended_story_scenes": ["厨房小帮手", "做点心", "整理小物", "院子里晒太阳"]
+    }
+  ]
+}

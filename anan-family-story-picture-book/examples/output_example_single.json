@@ -1,0 +1,185 @@
+{
+  "project_title": "安安和月亮小兔子的晚安路",
+  "batch_generation_mode": "single_book",
+  "story_count": 1,
+  "image_generation_mode": "final_page_image",
+  "stories": [
+    {
+      "title": "安安和月亮小兔子的晚安路",
+      "subtitle": "一本送给安安的睡前家庭故事绘本",
+      "age_range": "5-6岁",
+      "grade_stage": "幼儿园马上大班",
+      "story_theme": "睡前温暖故事",
+      "story_goal": "让安安感受到家人的陪伴和夜晚的安全感",
+      "virtue_focus": ["感恩", "安心表达"],
+      "novelty_hook": "月亮小兔子带着晚安星星袋来到安安房间，三颗星星分别来自故事、灯光和安安心里的感谢。",
+      "display_mode": "family_private_print",
+      "image_generation_mode": "final_page_image",
+      "child_character": {
+        "child_name": "安安",
+        "role": "主角",
+        "personality": ["活泼", "好奇", "爱想象"],
+        "interests": ["小兔子", "粉色", "月亮", "积木"]
+      },
+      "family_character_system": {
+        "role_rule": "家人是陪伴者和共同经历者，不批评、不催促。",
+        "members": [
+          {"display_name": "妈妈", "full_name": "徐贞", "role_in_story": "温柔陪伴者"},
+          {"display_name": "爷爷", "full_name": "邓明", "role_in_story": "慈爱讲述者"},
+          {"display_name": "奶奶", "full_name": "素云", "role_in_story": "生活陪伴者"}
+        ]
+      },
+      "featured_family_members": ["妈妈徐贞", "爷爷邓明", "奶奶素云"],
+      "visual_style": {
+        "style_name": "温馨水彩儿童绘本风格",
+        "color_mood": "柔和粉色、月光蓝、暖黄色",
+        "character_consistency": "安安保持圆润可爱的卡通形象，全书服装和发型一致。"
+      },
+      "story_outline": {
+        "title": "安安和月亮小兔子的晚安路",
+        "story_theme": "睡前温暖故事",
+        "story_goal": "建立夜晚安全感",
+        "virtue_focus": ["感恩", "安心表达"],
+        "novelty_hook": "晚安星星袋把家人的陪伴变成三颗可以看见的星星。",
+        "lesson_delivery": {
+          "show_dont_tell_rule": "不直接说“要感恩”，而是让安安发现每颗星星都来自家人的陪伴。",
+          "child_choice": "安安自己把三颗星星放进小兔子的袋子，并说出想把晚安送给家人。",
+          "natural_result": "安安心里变得亮亮的，带着感谢和安全感入睡。"
+        },
+        "family_plot_roles": [
+          {
+            "member": "妈妈徐贞",
+            "story_function": "陪伴和安心表达",
+            "plot_moment": "妈妈坐到安安身边，温柔说“我们陪你一起看看”。",
+            "relationship_warmth": "轻轻握住安安的小手，让安安知道夜晚有人陪。",
+            "virtue_support": "帮助安安把害怕和好奇说出来。"
+          },
+          {
+            "member": "爷爷邓明",
+            "story_function": "用故事连接第一颗晚安星星",
+            "plot_moment": "爷爷讲月亮故事，让安安发现第一颗星星藏在温柔的故事里。",
+            "relationship_warmth": "慢慢讲、轻轻听，给安安稳定感。",
+            "virtue_support": "让安安看见长辈陪伴值得感谢。"
+          },
+          {
+            "member": "奶奶素云",
+            "story_function": "用小灯照亮第二颗晚安星星",
+            "plot_moment": "奶奶点亮暖黄色小灯，让安安看见第二颗星星。",
+            "relationship_warmth": "用生活里的照顾表达爱。",
+            "virtue_support": "让安安感受到日常照顾里的温柔和感恩。"
+          }
+        ],
+        "core_message": "夜晚有月亮，也有家人的陪伴。",
+        "beginning": "安安在睡前看见窗边有一束柔柔的月光。",
+        "middle": "月亮小兔子邀请安安沿着光路找晚安星星，妈妈、爷爷和奶奶陪她一起发现。",
+        "ending": "安安把晚安星星放进心里，安心入睡。",
+        "featured_family_members": ["妈妈", "爷爷", "奶奶"],
+        "key_visual_motifs": ["月亮", "小兔子", "星星", "床头灯", "粉色小毯子"],
+        "page_count": 12
+      },
+      "cover_page": {
+        "page_type": "cover_page",
+        "series_name": "安安的家庭故事绘本",
+        "book_title": "安安和月亮小兔子的晚安路",
+        "subtitle": "睡前温暖故事",
+        "cover_copy": "把月光和家人的陪伴，装进安安的小故事里。",
+        "cover_scene_description": "安安抱着小兔子玩偶站在柔和月光下，妈妈、爷爷和奶奶在身后微笑陪伴。",
+        "featured_family_members": ["妈妈", "爷爷", "奶奶"],
+        "illustration_prompt": "温馨水彩儿童绘本封面插图，不带文字，安安抱着小兔子，月亮和家人陪伴。",
+        "final_cover_image_prompt": "生成可直接打印的儿童绘本封面，准确写出书名《安安和月亮小兔子的晚安路》，画面为安安抱着小兔子站在月光下，妈妈、爷爷、奶奶温柔陪伴，不要错字、乱码、英文、水印。",
+        "print_notes": "封面文字居上，人物居中，四周留安全边距。"
+      },
+      "title_copyright_page": {
+        "page_type": "title_copyright_page",
+        "book_title": "安安和月亮小兔子的晚安路",
+        "subtitle": "一本送给安安的睡前家庭故事绘本",
+        "prepared_for": "送给安安",
+        "created_by": "安安的家人",
+        "use_note": "家庭私印与亲子共读使用。",
+        "privacy_note": "本册不包含学校、住址、电话等隐私信息。",
+        "parent_note": "开心阅读和感受陪伴更重要。",
+        "print_notes": "不写虚假出版社或 ISBN。"
+      },
+      "gift_dedication_page": {
+        "page_type": "gift_dedication_page",
+        "title": "送给安安的话",
+        "message": "亲爱的安安，愿你在月亮、小兔子和家人的陪伴里，慢慢长大，安心想象。",
+        "from_text": "爱你的家人",
+        "signature_placeholder": "家人签名：__________",
+        "date_placeholder": "日期：____年__月__日",
+        "print_notes": "留出手写签名区。"
+      },
+      "family_intro_page": {
+        "page_type": "family_intro_page",
+        "title": "陪安安走进晚安路的家人们",
+        "intro_text": "今晚，安安会和家人一起寻找月亮送来的晚安星星。",
+        "featured_members": [
+          {"display_name": "妈妈", "full_name": "徐贞", "role_in_book": "温柔陪伴者"},
+          {"display_name": "爷爷", "full_name": "邓明", "role_in_book": "慈爱讲述者"},
+          {"display_name": "奶奶", "full_name": "素云", "role_in_book": "生活陪伴者"}
+        ],
+        "closing_text": "愿每一页故事，都留下安安和家人一起阅读的快乐时光。",
+        "illustration_prompt": "家庭角色页插图，安安和妈妈、爷爷、奶奶坐在柔和灯光里，不带文字。",
+        "final_page_image_prompt": "生成家庭角色页成品图，标题准确写出“陪安安走进晚安路的家人们”，人物为安安、妈妈、爷爷、奶奶，中文清晰无错字。",
+        "print_notes": "人物介绍简短，适合单页展示。"
+      },
+      "story_pages": [
+        {"page_number": 1, "page_type": "story", "page_title": "窗边的月光", "page_text": "睡前，安安看见窗边有一条亮亮的月光路。", "scene_description": "安安穿着睡衣站在窗边，月光落在粉色小毯子上。", "featured_characters": ["安安"], "emotion_tone": "好奇", "illustration_prompt": "不带文字的水彩插图：安安看见窗边月光路，房间温暖安静。", "final_page_image_prompt": "生成图文一体绘本页，标题“窗边的月光”，正文“睡前，安安看见窗边有一条亮亮的月光路。”，中文必须准确清晰，不要多余文字。", "text_rendering_notes": "正文不超过两行，放在页面上方。", "print_notes": "人物和月光不要被文字遮挡。"},
+        {"page_number": 2, "page_type": "story", "page_title": "小兔子来了", "page_text": "月光里，跳出一只软软的月亮小兔子。", "scene_description": "一只发光的小兔子从月光里轻轻跳出来，安安惊喜地蹲下看。", "featured_characters": ["安安", "月亮小兔子"], "emotion_tone": "惊喜", "illustration_prompt": "不带文字的水彩插图：月亮小兔子从月光中出现，画面柔和。", "final_page_image_prompt": "生成图文一体绘本页，标题“小兔子来了”，正文“月光里，跳出一只软软的月亮小兔子。”，不要错字、乱码或英文。", "text_rendering_notes": "文字和小兔子保持距离。", "print_notes": "留出安全边距。"},
+        {"page_number": 3, "page_type": "story", "page_title": "妈妈的声音", "page_text": "妈妈轻轻说：“我们陪你一起看看。”", "scene_description": "妈妈徐贞坐到安安身边，轻轻握着安安的小手。", "featured_characters": ["安安", "妈妈"], "emotion_tone": "安心", "illustration_prompt": "不带文字的水彩插图：妈妈陪安安看月亮小兔子，灯光温暖。", "final_page_image_prompt": "生成图文一体绘本页，标题“妈妈的声音”，正文“妈妈轻轻说：“我们陪你一起看看。””，中文标点准确，文字清晰。", "text_rendering_notes": "对话短句单独成行。", "print_notes": "妈妈和安安表情温柔。"},
+        {"page_number": 4, "page_type": "story", "page_title": "晚安星星", "page_text": "小兔子说：“今晚要找三颗晚安星星。”", "scene_description": "月亮小兔子举着小星星袋，窗外有三点柔光。", "featured_characters": ["安安", "月亮小兔子"], "emotion_tone": "期待", "illustration_prompt": "不带文字的水彩插图：小兔子拿着星星袋，安安认真听。", "final_page_image_prompt": "生成图文一体绘本页，标题“晚安星星”，正文“小兔子说：“今晚要找三颗晚安星星。””，中文必须完全一致。", "text_rendering_notes": "不要添加数字以外的额外文字。", "print_notes": "三颗星星清楚可见。"},
+        {"page_number": 5, "page_type": "story", "page_title": "爷爷的故事", "page_text": "爷爷说，第一颗星星藏在温柔的故事里。", "scene_description": "爷爷邓明坐在小椅子上讲月亮故事，安安靠近听。", "featured_characters": ["安安", "爷爷"], "emotion_tone": "专注", "illustration_prompt": "不带文字的水彩插图：爷爷讲故事，月光落在书页上。", "final_page_image_prompt": "生成图文一体绘本页，标题“爷爷的故事”，正文“爷爷说，第一颗星星藏在温柔的故事里。”，中文准确清楚。", "text_rendering_notes": "文字放在上方留白。", "print_notes": "书页不要出现乱码文字。"},
+        {"page_number": 6, "page_type": "story", "page_title": "奶奶的小灯", "page_text": "奶奶点亮小灯，第二颗星星亮了起来。", "scene_description": "奶奶素云点亮暖黄色小灯，安安和小兔子看见星光。", "featured_characters": ["安安", "奶奶", "月亮小兔子"], "emotion_tone": "温暖", "illustration_prompt": "不带文字的水彩插图：奶奶点灯，房间有柔和星光。", "final_page_image_prompt": "生成图文一体绘本页，标题“奶奶的小灯”，正文“奶奶点亮小灯，第二颗星星亮了起来。”，不要多余文字。", "text_rendering_notes": "中文大而清楚。", "print_notes": "灯光柔和，不刺眼。"},
+        {"page_number": 7, "page_type": "story", "page_title": "安安的发现", "page_text": "安安发现，第三颗星星在自己的小手心里。", "scene_description": "安安摊开手心，里面有一颗小小的粉色星星。", "featured_characters": ["安安", "月亮小兔子"], "emotion_tone": "惊喜", "illustration_prompt": "不带文字的水彩插图：安安手心有粉色星星，小兔子微笑。", "final_page_image_prompt": "生成图文一体绘本页，标题“安安的发现”，正文“安安发现，第三颗星星在自己的小手心里。”，中文必须准确。", "text_rendering_notes": "正文不遮挡手心星星。", "print_notes": "手心星星要清晰。"},
+        {"page_number": 8, "page_type": "story", "page_title": "一起放进袋子", "page_text": "安安把三颗星星，轻轻放进小兔子的袋子。", "scene_description": "安安把星星放进小兔子的柔软袋子，家人在旁边微笑。", "featured_characters": ["安安", "妈妈", "爷爷", "奶奶", "月亮小兔子"], "emotion_tone": "满足", "illustration_prompt": "不带文字的水彩插图：安安放星星，家人温柔看着。", "final_page_image_prompt": "生成图文一体绘本页，标题“一起放进袋子”，正文“安安把三颗星星，轻轻放进小兔子的袋子。”，不要乱码。", "text_rendering_notes": "文字在上方，人物在下方。", "print_notes": "家人可缩小出现，不要拥挤。"},
+        {"page_number": 9, "page_type": "story", "page_title": "晚安路亮了", "page_text": "月光路变得更亮，像一条软软的丝带。", "scene_description": "窗边月光延展开来，像柔软丝带铺在房间里。", "featured_characters": ["安安", "月亮小兔子"], "emotion_tone": "安静", "illustration_prompt": "不带文字的水彩插图：柔软月光路在房间里发亮。", "final_page_image_prompt": "生成图文一体绘本页，标题“晚安路亮了”，正文“月光路变得更亮，像一条软软的丝带。”，中文清晰无英文。", "text_rendering_notes": "短句分两行也可以。", "print_notes": "画面保持安静。"},
+        {"page_number": 10, "page_type": "story", "page_title": "家人的晚安", "page_text": "妈妈、爷爷和奶奶，都把晚安送给安安。", "scene_description": "妈妈、爷爷和奶奶围在安安床边，轻轻道晚安。", "featured_characters": ["安安", "妈妈", "爷爷", "奶奶"], "emotion_tone": "被爱", "illustration_prompt": "不带文字的水彩插图：家人围在床边给安安晚安。", "final_page_image_prompt": "生成图文一体绘本页，标题“家人的晚安”，正文“妈妈、爷爷和奶奶，都把晚安送给安安。”，中文完全一致。", "text_rendering_notes": "不要把文字压在人脸上。", "print_notes": "床边留白充足。"},
+        {"page_number": 11, "page_type": "story", "page_title": "小兔子回家", "page_text": "月亮小兔子挥挥手，跳回安静的月光里。", "scene_description": "小兔子在窗边挥手，身体渐渐融进月光。", "featured_characters": ["安安", "月亮小兔子"], "emotion_tone": "柔和告别", "illustration_prompt": "不带文字的水彩插图：小兔子向安安挥手，月光温柔。", "final_page_image_prompt": "生成图文一体绘本页，标题“小兔子回家”，正文“月亮小兔子挥挥手，跳回安静的月光里。”，不添加其他文字。", "text_rendering_notes": "文字放在顶部留白。", "print_notes": "月光不要过亮。"},
+        {"page_number": 12, "page_type": "story", "page_title": "安安睡着啦", "page_text": "安安心里亮亮的，抱着小兔子慢慢睡着了。", "scene_description": "安安抱着小兔子玩偶睡在柔软被窝里，窗外月亮安静。", "featured_characters": ["安安"], "emotion_tone": "安心入睡", "illustration_prompt": "不带文字的水彩插图：安安抱着小兔子安心入睡，月亮在窗外。", "final_page_image_prompt": "生成图文一体绘本页，标题“安安睡着啦”，正文“安安心里亮亮的，抱着小兔子慢慢睡着了。”，中文准确清楚。", "text_rendering_notes": "正文短，适合睡前。", "print_notes": "结尾页前保持安静氛围。"}
+      ],
+      "ending_page": {
+        "page_type": "ending_page",
+        "ending_title": "故事读完啦",
+        "ending_message": "今天，安安和家人一起走过了温柔的晚安路。",
+        "review_points": ["你看见了哪颗星星？", "你最喜欢谁陪安安？", "今晚想和谁说晚安？"],
+        "parent_child_questions": ["安安最喜欢故事里的哪一页？", "月亮小兔子还会去哪儿呢？", "我们也一起说晚安吧？"],
+        "encouragement": "慢慢读、慢慢看，每一次想象都很珍贵。",
+        "illustration_prompt": "不带文字的结尾页插图：月亮、小兔子和三颗星星。",
+        "final_ending_page_image_prompt": "生成结尾页成品图，准确写出标题“故事读完啦”和结尾语“今天，安安和家人一起走过了温柔的晚安路。”，中文清晰无错字。",
+        "print_notes": "可作为第15页。"
+      },
+      "back_cover_page": {
+        "page_type": "back_cover_page",
+        "series_name": "安安的家庭故事绘本",
+        "back_cover_title": "下一次，我们再一起走进一个新故事",
+        "back_cover_copy": "故事藏在月亮里，藏在花园里，也藏在家人每天的陪伴里。",
+        "this_book_review": "安安找到了三颗晚安星星。",
+        "next_book_hint": "下一本，也许会去花园寻宝。",
+        "parent_signature_area": "亲子共读日期：____年__月__日  家长签名：________",
+        "optional_qr_placeholder": "二维码预留区：可放电子版或更多故事入口",
+        "illustration_prompt": "不带文字的封底插图：月亮、小兔子和安静花园。",
+        "final_back_cover_image_prompt": "生成封底成品图，准确写出“下一次，我们再一起走进一个新故事”，不要真实二维码、不要水印、不要错字。",
+        "print_notes": "封底安静，留签名区。"
+      },
+      "print_book_structure": {
+        "book_format": "printable_story_picture_book",
+        "recommended_size": "A5 或 210mm x 210mm 方形儿童绘本",
+        "default_page_count": 16,
+        "page_order": ["cover_page", "title_copyright_page", "gift_dedication_page", "family_intro_page", "story_pages", "ending_page", "back_cover_page"],
+        "binding_suggestion": "骑马钉、胶装或环装",
+        "safe_margin_suggestion": "重要文字距离裁切边至少8-10mm。"
+      },
+      "parent_guide": {
+        "reading_tone": "温柔、慢一点、允许安安停下来观察画面。",
+        "questions": ["你看见了什么？", "你觉得月亮小兔子想说什么？", "你想把晚安送给谁？"],
+        "avoid": ["催促回答", "讲大道理", "比较孩子"]
+      },
+      "safety_notes": [
+        "不包含学校、住址、电话等隐私信息。",
+        "不生成真实儿童照片。",
+        "故事没有恐怖、危险或学习压力内容。"
+      ]
+    }
+  ],
+  "batch_summary": {}
+}

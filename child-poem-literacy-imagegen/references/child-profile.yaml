@@ -1,0 +1,41 @@
+child:
+  nickname: "安安"
+  full_name: "安知"
+  stage: "幼儿园"
+  literacy_level: "零基础"
+  reading_experience:
+    - "有绘本阅读经验"
+    - "有图画本阅读经验"
+  interests:
+    - "动物"
+    - "海洋生物"
+    - "大自然"
+    - "彩虹"
+  preferred_role:
+    - "喜欢主导事物"
+    - "适合设计成主动探索、带领小动物、选择路线、发现答案的画面"
+  avoid:
+    - "不要恐怖、暴力、危险、压迫感强的画面"
+    - "不要过多文字"
+    - "不要考试感或纠错感"
+  style_default: "由技能按主题自动选择，优先温暖、明亮、绘本感强"
+family:
+  father:
+    name: "士林"
+    role: "安安爸爸"
+  mother:
+    name: "徐贞"
+    role: "安安妈妈"
+  optional_companions:
+    - name: "子辰"
+      role: "安安堂哥"
+    - name: "琪琪"
+      role: "小哥"
+    - name: "航航"
+      role: "表哥"
+    - name: "雨涵"
+      role: "表姐"
+book:
+  purpose: "打印装订成安安的古诗词和识字教学绘本"
+  default_print_size: "A4 portrait"
+  default_batch: "封面 + 描述 + 10 个不同教学内页"

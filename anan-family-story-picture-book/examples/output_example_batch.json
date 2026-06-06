@@ -1,0 +1,275 @@
+{
+  "project_title": "安安的家庭故事绘本系列",
+  "batch_generation_mode": "multi_book_batch",
+  "story_count": 3,
+  "image_generation_mode": "final_page_image",
+  "stories": [
+    {
+      "title": "安安和月亮小兔子的晚安路",
+      "subtitle": "睡前温暖故事",
+      "age_range": "5-6岁",
+      "grade_stage": "幼儿园马上大班",
+      "story_theme": "睡前温暖故事",
+      "story_goal": "建立安全感",
+      "virtue_focus": ["感恩", "安心表达"],
+      "novelty_hook": "月亮小兔子和晚安星星袋把家人的陪伴变成可以看见的星星。",
+      "display_mode": "family_private_print",
+      "image_generation_mode": "final_page_image",
+      "child_character": {"child_name": "安安", "role": "主角", "interests": ["小兔子", "月亮"]},
+      "family_character_system": {"role_rule": "家人是陪伴者和共同经历者。"},
+      "featured_family_members": ["妈妈徐贞", "爷爷邓明"],
+      "visual_style": {"style_name": "温馨水彩儿童绘本风格", "shared_series_style": true},
+      "story_outline": {
+        "title": "安安和月亮小兔子的晚安路",
+        "story_theme": "睡前温暖故事",
+        "story_goal": "建立安全感",
+        "virtue_focus": ["感恩", "安心表达"],
+        "novelty_hook": "月亮小兔子和晚安星星袋",
+        "lesson_delivery": {
+          "show_dont_tell_rule": "让安安通过寻找星星看见家人的陪伴，不直接讲感恩道理。",
+          "child_choice": "安安把星星装进袋子，并把晚安送给家人。",
+          "natural_result": "安安心里亮起来，安心入睡。"
+        },
+        "family_plot_roles": [
+          {
+            "member": "妈妈徐贞",
+            "story_function": "陪伴安安看见月光路",
+            "plot_moment": "妈妈坐到安安身边说一起看。",
+            "relationship_warmth": "轻轻陪伴和回应安安的好奇。",
+            "virtue_support": "帮助安安安心表达。"
+          },
+          {
+            "member": "爷爷邓明",
+            "story_function": "讲出第一颗晚安星星",
+            "plot_moment": "爷爷用月亮故事带出星星线索。",
+            "relationship_warmth": "慢慢讲故事。",
+            "virtue_support": "让安安感受到长辈陪伴值得感谢。"
+          }
+        ],
+        "core_message": "夜晚有月亮，也有家人的陪伴。",
+        "beginning": "安安在睡前看见窗边出现一条柔柔的月光路。",
+        "middle": "月亮小兔子邀请安安找晚安星星，妈妈和爷爷分别带来陪伴线索。",
+        "ending": "安安把晚安星星装进心里，安心和家人道晚安。",
+        "page_count": 12
+      },
+      "cover_page": {
+        "page_type": "cover_page",
+        "series_name": "安安的家庭故事绘本系列",
+        "book_title": "安安和月亮小兔子的晚安路",
+        "subtitle": "睡前温暖故事",
+        "cover_copy": "月光把晚安送到安安身边。",
+        "cover_scene_description": "安安抱着小兔子站在月光下，妈妈和爷爷陪在身边。",
+        "featured_family_members": ["妈妈", "爷爷"],
+        "illustration_prompt": "睡前月光封面插图，不带文字。",
+        "final_cover_image_prompt": "生成封面成品图，准确写出《安安和月亮小兔子的晚安路》，安安、妈妈、爷爷在柔和月光下，不要错字乱码。",
+        "print_notes": "封面留安全边距。"
+      },
+      "title_copyright_page": {"page_type": "title_copyright_page", "book_title": "安安和月亮小兔子的晚安路", "prepared_for": "送给安安", "created_by": "安安的家人", "use_note": "家庭私印与亲子共读使用。", "privacy_note": "不包含学校、住址、电话。"},
+      "gift_dedication_page": {"page_type": "gift_dedication_page", "title": "送给安安的话", "message": "愿安安每晚都被温柔陪伴。", "from_text": "爱你的家人"},
+      "family_intro_page": {"page_type": "family_intro_page", "title": "今晚陪安安的人", "intro_text": "妈妈和爷爷陪安安寻找晚安星星。", "featured_members": [{"display_name": "妈妈", "full_name": "徐贞"}, {"display_name": "爷爷", "full_name": "邓明"}], "closing_text": "一起读故事，一起说晚安。"},
+      "story_pages": [
+        {"page_number": 1, "page_type": "story", "page_title": "月光来了", "page_text": "安安看见窗边有一条月光路。", "scene_description": "安安站在窗边看月光。", "featured_characters": ["安安"], "emotion_tone": "好奇", "illustration_prompt": "安安看月光，不带文字。", "final_page_image_prompt": "生成页面，标题“月光来了”，正文“安安看见窗边有一条月光路。”，中文准确。", "text_rendering_notes": "中文清晰。", "print_notes": "留白充足。"},
+        {"page_number": 2, "page_type": "story", "page_title": "小兔子", "page_text": "月亮小兔子跳到安安面前。", "scene_description": "月亮小兔子出现。", "featured_characters": ["安安", "月亮小兔子"], "emotion_tone": "惊喜", "illustration_prompt": "小兔子出现，不带文字。", "final_page_image_prompt": "生成页面，标题“小兔子”，正文“月亮小兔子跳到安安面前。”，中文准确。", "text_rendering_notes": "不加多余字。", "print_notes": "小兔子清楚。"},
+        {"page_number": 3, "page_type": "story", "page_title": "妈妈陪着", "page_text": "妈妈说：“我陪你一起看。”", "scene_description": "妈妈坐到安安身边。", "featured_characters": ["安安", "妈妈"], "emotion_tone": "安心", "illustration_prompt": "妈妈陪安安，不带文字。", "final_page_image_prompt": "生成页面，标题“妈妈陪着”，正文“妈妈说：“我陪你一起看。””，中文准确。", "text_rendering_notes": "对话清楚。", "print_notes": "表情温柔。"},
+        {"page_number": 4, "page_type": "story", "page_title": "爷爷的星星", "page_text": "爷爷讲起第一颗晚安星星。", "scene_description": "爷爷在月光下讲故事。", "featured_characters": ["安安", "爷爷"], "emotion_tone": "专注", "illustration_prompt": "爷爷讲星星，不带文字。", "final_page_image_prompt": "生成页面，标题“爷爷的星星”，正文“爷爷讲起第一颗晚安星星。”，中文准确。", "text_rendering_notes": "正文短。", "print_notes": "画面安静。"},
+        {"page_number": 5, "page_type": "story", "page_title": "第二颗", "page_text": "第二颗星星落在安安的小毯子上。", "scene_description": "小毯子上有星星光。", "featured_characters": ["安安", "妈妈"], "emotion_tone": "温暖", "illustration_prompt": "星星落在毯子上，不带文字。", "final_page_image_prompt": "生成页面，标题“第二颗”，正文“第二颗星星落在安安的小毯子上。”，中文准确。", "text_rendering_notes": "不遮挡星星。", "print_notes": "粉色柔和。"},
+        {"page_number": 6, "page_type": "story", "page_title": "第三颗", "page_text": "第三颗星星藏在安安的笑里。", "scene_description": "安安笑起来，星光在脸旁。", "featured_characters": ["安安"], "emotion_tone": "开心", "illustration_prompt": "安安微笑，不带文字。", "final_page_image_prompt": "生成页面，标题“第三颗”，正文“第三颗星星藏在安安的笑里。”，中文准确。", "text_rendering_notes": "不挡脸。", "print_notes": "星光轻柔。"},
+        {"page_number": 7, "page_type": "story", "page_title": "装进袋子", "page_text": "安安把星星放进小兔子的袋子。", "scene_description": "安安和小兔子一起装星星。", "featured_characters": ["安安", "月亮小兔子"], "emotion_tone": "满足", "illustration_prompt": "安安装星星，不带文字。", "final_page_image_prompt": "生成页面，标题“装进袋子”，正文“安安把星星放进小兔子的袋子。”，中文准确。", "text_rendering_notes": "文字上方。", "print_notes": "袋子可爱。"},
+        {"page_number": 8, "page_type": "story", "page_title": "月光变亮", "page_text": "月光路轻轻亮了起来。", "scene_description": "房间里的月光更亮。", "featured_characters": ["安安", "妈妈"], "emotion_tone": "安静", "illustration_prompt": "月光路变亮，不带文字。", "final_page_image_prompt": "生成页面，标题“月光变亮”，正文“月光路轻轻亮了起来。”，中文准确。", "text_rendering_notes": "文字简短。", "print_notes": "低饱和色。"},
+        {"page_number": 9, "page_type": "story", "page_title": "说晚安", "page_text": "妈妈和爷爷都对安安说晚安。", "scene_description": "妈妈爷爷在床边说晚安。", "featured_characters": ["安安", "妈妈", "爷爷"], "emotion_tone": "被爱", "illustration_prompt": "家人说晚安，不带文字。", "final_page_image_prompt": "生成页面，标题“说晚安”，正文“妈妈和爷爷都对安安说晚安。”，中文准确。", "text_rendering_notes": "不加英文。", "print_notes": "床边温暖。"},
+        {"page_number": 10, "page_type": "story", "page_title": "小兔子回家", "page_text": "小兔子跳回柔柔的月光里。", "scene_description": "小兔子回到月光。", "featured_characters": ["安安", "月亮小兔子"], "emotion_tone": "告别", "illustration_prompt": "小兔子回月光，不带文字。", "final_page_image_prompt": "生成页面，标题“小兔子回家”，正文“小兔子跳回柔柔的月光里。”，中文准确。", "text_rendering_notes": "短句清楚。", "print_notes": "画面柔和。"},
+        {"page_number": 11, "page_type": "story", "page_title": "安安心里", "page_text": "安安心里也有一颗亮亮的星星。", "scene_description": "安安闭眼微笑。", "featured_characters": ["安安"], "emotion_tone": "安心", "illustration_prompt": "安安心里有星星，不带文字。", "final_page_image_prompt": "生成页面，标题“安安心里”，正文“安安心里也有一颗亮亮的星星。”，中文准确。", "text_rendering_notes": "不遮挡表情。", "print_notes": "留白。"},
+        {"page_number": 12, "page_type": "story", "page_title": "睡着啦", "page_text": "安安抱着小兔子，慢慢睡着了。", "scene_description": "安安抱着玩偶睡着。", "featured_characters": ["安安"], "emotion_tone": "安睡", "illustration_prompt": "安安睡着，不带文字。", "final_page_image_prompt": "生成页面，标题“睡着啦”，正文“安安抱着小兔子，慢慢睡着了。”，中文准确。", "text_rendering_notes": "适合睡前。", "print_notes": "结尾安静。"}
+      ],
+      "ending_page": {"page_type": "ending_page", "ending_title": "故事读完啦", "ending_message": "安安把晚安星星放进心里。", "parent_child_questions": ["你想把晚安送给谁？"], "encouragement": "慢慢读，每一次陪伴都很珍贵。"},
+      "back_cover_page": {"page_type": "back_cover_page", "series_name": "安安的家庭故事绘本系列", "back_cover_title": "下一次，我们再一起走进一个新故事", "back_cover_copy": "故事藏在月亮里，也藏在家人的陪伴里。"},
+      "print_book_structure": {"book_format": "printable_story_picture_book", "default_page_count": 16, "binding_suggestion": "骑马钉或胶装"},
+      "parent_guide": {"reading_tone": "慢慢读，轻轻问。", "questions": ["你看见了什么？", "你喜欢哪颗星星？"]},
+      "safety_notes": ["不含隐私信息。", "不含恐怖或危险内容。"]
+    },
+    {
+      "title": "安安的花园寻宝小队",
+      "subtitle": "家庭冒险故事",
+      "age_range": "5-6岁",
+      "grade_stage": "幼儿园马上大班",
+      "story_theme": "家庭冒险故事",
+      "story_goal": "鼓励探索与合作",
+      "virtue_focus": ["合作", "分享"],
+      "novelty_hook": "花园里的小兔子信箱会把大家找到的线索变成一张笑脸地图。",
+      "display_mode": "family_private_print",
+      "image_generation_mode": "final_page_image",
+      "child_character": {"child_name": "安安", "role": "主角", "interests": ["花园", "积木", "小兔子"]},
+      "family_character_system": {"role_rule": "爸爸和哥哥姐姐陪安安安全探索。"},
+      "featured_family_members": ["爸爸士林", "表姐雨涵", "表哥航航"],
+      "visual_style": {"style_name": "温馨水彩儿童绘本风格", "shared_series_style": true},
+      "story_outline": {
+        "title": "安安的花园寻宝小队",
+        "story_theme": "家庭冒险故事",
+        "story_goal": "鼓励探索与合作",
+        "virtue_focus": ["合作", "分享"],
+        "novelty_hook": "花园小兔子信箱和笑脸地图",
+        "lesson_delivery": {
+          "show_dont_tell_rule": "让安安和家人一起找线索、轮流分享发现，而不是直接讲合作道理。",
+          "child_choice": "安安邀请大家一起打开信箱，并把地图给每个人看。",
+          "natural_result": "大家因为合作找到花园地图，安安体验分享的快乐。"
+        },
+        "family_plot_roles": [
+          {
+            "member": "爸爸士林",
+            "story_function": "安全探索的陪玩者",
+            "plot_moment": "爸爸蹲下和安安一起读线索卡。",
+            "relationship_warmth": "陪安安慢慢找，不催促。",
+            "virtue_support": "示范合作时先听安安想法。"
+          },
+          {
+            "member": "表姐雨涵",
+            "story_function": "发现爱心形叶子线索",
+            "plot_moment": "雨涵姐姐找到一片爱心形叶子。",
+            "relationship_warmth": "把发现分享给安安看。",
+            "virtue_support": "自然呈现分享和轮流观察。"
+          },
+          {
+            "member": "表哥航航",
+            "story_function": "发现粉色石头线索",
+            "plot_moment": "航航哥哥在小路边发现粉色石头。",
+            "relationship_warmth": "用活力带动寻宝节奏。",
+            "virtue_support": "让安安体验团队里每个人都有贡献。"
+          }
+        ],
+        "core_message": "一起找线索，一起分享发现。",
+        "beginning": "安安在花园门口发现一张小线索卡。",
+        "middle": "爸爸、雨涵姐姐和航航哥哥分别找到线索，大家一起打开小兔子信箱。",
+        "ending": "安安把笑脸地图分享给每个人，寻宝小队开心回家。",
+        "page_count": 12
+      },
+      "cover_page": {
+        "page_type": "cover_page",
+        "series_name": "安安的家庭故事绘本系列",
+        "book_title": "安安的花园寻宝小队",
+        "subtitle": "家庭冒险故事",
+        "cover_copy": "一个安全又有趣的花园小冒险。",
+        "cover_scene_description": "安安、爸爸、表姐雨涵和表哥航航在花园门口拿着线索卡。",
+        "featured_family_members": ["爸爸", "表姐雨涵", "表哥航航"],
+        "illustration_prompt": "花园寻宝封面插图，不带文字。",
+        "final_cover_image_prompt": "生成封面成品图，准确写出《安安的花园寻宝小队》，安安和家人在花园寻宝，不要错字乱码。",
+        "print_notes": "花园元素明亮不杂乱。"
+      },
+      "title_copyright_page": {"page_type": "title_copyright_page", "book_title": "安安的花园寻宝小队", "prepared_for": "送给安安", "created_by": "安安的家人", "use_note": "家庭私印与亲子共读使用。", "privacy_note": "不包含学校、住址、电话。"},
+      "gift_dedication_page": {"page_type": "gift_dedication_page", "title": "送给安安的话", "message": "愿安安一直带着好奇看世界。", "from_text": "爱你的家人"},
+      "family_intro_page": {"page_type": "family_intro_page", "title": "花园寻宝小队", "intro_text": "爸爸、雨涵姐姐和航航哥哥陪安安找线索。", "featured_members": [{"display_name": "爸爸", "full_name": "士林"}, {"display_name": "表姐雨涵", "full_name": "雨涵"}, {"display_name": "表哥航航", "full_name": "航航"}], "closing_text": "一起出发，一起发现。"},
+      "story_pages": [
+        {"page_number": 1, "page_type": "story", "page_title": "花园门口", "page_text": "安安在花园门口发现一张小线索卡。", "scene_description": "安安发现线索卡。", "featured_characters": ["安安"], "emotion_tone": "好奇", "illustration_prompt": "安安发现线索卡，不带文字。", "final_page_image_prompt": "生成页面，标题“花园门口”，正文“安安在花园门口发现一张小线索卡。”，中文准确。", "text_rendering_notes": "文字清晰。", "print_notes": "线索卡清楚。"},
+        {"page_number": 2, "page_type": "story", "page_title": "爸爸来了", "page_text": "爸爸说：“我们一起慢慢找。”", "scene_description": "爸爸蹲下看线索。", "featured_characters": ["安安", "爸爸"], "emotion_tone": "安心", "illustration_prompt": "爸爸陪安安，不带文字。", "final_page_image_prompt": "生成页面，标题“爸爸来了”，正文“爸爸说：“我们一起慢慢找。””，中文准确。", "text_rendering_notes": "对话清楚。", "print_notes": "动作安全。"},
+        {"page_number": 3, "page_type": "story", "page_title": "雨涵姐姐", "page_text": "雨涵姐姐找到一片爱心形叶子。", "scene_description": "雨涵姐姐举起叶子。", "featured_characters": ["安安", "表姐雨涵"], "emotion_tone": "发现", "illustration_prompt": "找到爱心叶子，不带文字。", "final_page_image_prompt": "生成页面，标题“雨涵姐姐”，正文“雨涵姐姐找到一片爱心形叶子。”，中文准确。", "text_rendering_notes": "不加英文。", "print_notes": "叶子明显。"},
+        {"page_number": 4, "page_type": "story", "page_title": "航航哥哥", "page_text": "航航哥哥在小路边发现粉色石头。", "scene_description": "航航哥哥发现粉色石头。", "featured_characters": ["安安", "表哥航航"], "emotion_tone": "兴奋", "illustration_prompt": "发现粉色石头，不带文字。", "final_page_image_prompt": "生成页面，标题“航航哥哥”，正文“航航哥哥在小路边发现粉色石头。”，中文准确。", "text_rendering_notes": "短句。", "print_notes": "小路安全。"},
+        {"page_number": 5, "page_type": "story", "page_title": "三个线索", "page_text": "三样小东西排成了一条花园小路。", "scene_description": "叶子、石头和线索卡排成路。", "featured_characters": ["安安", "爸爸", "表姐雨涵", "表哥航航"], "emotion_tone": "合作", "illustration_prompt": "三样线索排成小路，不带文字。", "final_page_image_prompt": "生成页面，标题“三个线索”，正文“三样小东西排成了一条花园小路。”，中文准确。", "text_rendering_notes": "不遮挡线索。", "print_notes": "画面不拥挤。"},
+        {"page_number": 6, "page_type": "story", "page_title": "小门", "page_text": "安安轻轻推开花丛旁的小木门。", "scene_description": "安安推开低矮小木门。", "featured_characters": ["安安", "爸爸"], "emotion_tone": "勇敢", "illustration_prompt": "安安推开小木门，不带文字。", "final_page_image_prompt": "生成页面，标题“小门”，正文“安安轻轻推开花丛旁的小木门。”，中文准确。", "text_rendering_notes": "文字上方。", "print_notes": "动作安全。"},
+        {"page_number": 7, "page_type": "story", "page_title": "小兔子信箱", "page_text": "小木门后，有一个小兔子信箱。", "scene_description": "花丛中有小兔子形状信箱。", "featured_characters": ["安安", "表姐雨涵"], "emotion_tone": "惊喜", "illustration_prompt": "小兔子信箱，不带文字。", "final_page_image_prompt": "生成页面，标题“小兔子信箱”，正文“小木门后，有一个小兔子信箱。”，中文准确。", "text_rendering_notes": "不加多字。", "print_notes": "信箱可爱。"},
+        {"page_number": 8, "page_type": "story", "page_title": "一起打开", "page_text": "安安请大家一起打开信箱。", "scene_description": "大家围着信箱。", "featured_characters": ["安安", "爸爸", "表姐雨涵", "表哥航航"], "emotion_tone": "合作", "illustration_prompt": "大家打开信箱，不带文字。", "final_page_image_prompt": "生成页面，标题“一起打开”，正文“安安请大家一起打开信箱。”，中文准确。", "text_rendering_notes": "人物不拥挤。", "print_notes": "留白。"},
+        {"page_number": 9, "page_type": "story", "page_title": "宝物", "page_text": "信箱里，是一张画着笑脸的花园地图。", "scene_description": "信箱里有笑脸地图。", "featured_characters": ["安安"], "emotion_tone": "满足", "illustration_prompt": "笑脸地图，不带文字。", "final_page_image_prompt": "生成页面，标题“宝物”，正文“信箱里，是一张画着笑脸的花园地图。”，中文准确。", "text_rendering_notes": "地图不要出现乱码。", "print_notes": "地图可无文字。"},
+        {"page_number": 10, "page_type": "story", "page_title": "分享发现", "page_text": "安安把地图给每个人都看一看。", "scene_description": "安安分享地图。", "featured_characters": ["安安", "爸爸", "表姐雨涵", "表哥航航"], "emotion_tone": "分享", "illustration_prompt": "安安分享地图，不带文字。", "final_page_image_prompt": "生成页面，标题“分享发现”，正文“安安把地图给每个人都看一看。”，中文准确。", "text_rendering_notes": "短句。", "print_notes": "温暖合作。"},
+        {"page_number": 11, "page_type": "story", "page_title": "回家路", "page_text": "大家沿着花香，慢慢走回家。", "scene_description": "大家走在花园小路上。", "featured_characters": ["安安", "爸爸", "表姐雨涵", "表哥航航"], "emotion_tone": "放松", "illustration_prompt": "花园回家路，不带文字。", "final_page_image_prompt": "生成页面，标题“回家路”，正文“大家沿着花香，慢慢走回家。”，中文准确。", "text_rendering_notes": "文字清楚。", "print_notes": "色彩柔和。"},
+        {"page_number": 12, "page_type": "story", "page_title": "寻宝小队", "page_text": "安安说：“下次，我们还一起找。”", "scene_description": "安安和家人在花园门口挥手。", "featured_characters": ["安安", "爸爸", "表姐雨涵", "表哥航航"], "emotion_tone": "期待", "illustration_prompt": "寻宝小队挥手，不带文字。", "final_page_image_prompt": "生成页面，标题“寻宝小队”，正文“安安说：“下次，我们还一起找。””，中文准确。", "text_rendering_notes": "对话准确。", "print_notes": "结尾明亮。"}
+      ],
+      "ending_page": {"page_type": "ending_page", "ending_title": "故事读完啦", "ending_message": "安安和家人完成了一次温柔的小冒险。", "parent_child_questions": ["你会先找哪条线索？"], "encouragement": "一起发现，比找到宝物更开心。"},
+      "back_cover_page": {"page_type": "back_cover_page", "series_name": "安安的家庭故事绘本系列", "back_cover_title": "下一次，我们再一起走进一个新故事", "back_cover_copy": "故事藏在花园里，也藏在大家一起找线索的时候。"},
+      "print_book_structure": {"book_format": "printable_story_picture_book", "default_page_count": 16, "binding_suggestion": "骑马钉或胶装"},
+      "parent_guide": {"reading_tone": "鼓励安安观察和表达。", "questions": ["你看见了什么线索？", "你想和谁一起找？"]},
+      "safety_notes": ["小冒险限定在安全花园场景。", "不含隐私信息。"]
+    },
+    {
+      "title": "安安不开心的时候",
+      "subtitle": "情绪表达故事",
+      "age_range": "5-6岁",
+      "grade_stage": "幼儿园马上大班",
+      "story_theme": "情绪表达故事",
+      "story_goal": "帮助安安表达委屈和被安慰",
+      "virtue_focus": ["诚实表达", "同理心"],
+      "novelty_hook": "安安心里的灰色小云会在被听见后慢慢变轻。",
+      "display_mode": "family_private_print",
+      "image_generation_mode": "final_page_image",
+      "child_character": {"child_name": "安安", "role": "主角", "interests": ["粉色", "小兔子", "画画"]},
+      "family_character_system": {"role_rule": "妈妈和奶奶倾听安安的感受。"},
+      "featured_family_members": ["妈妈徐贞", "奶奶素云"],
+      "visual_style": {"style_name": "温馨水彩儿童绘本风格", "shared_series_style": true},
+      "story_outline": {
+        "title": "安安不开心的时候",
+        "story_theme": "情绪表达故事",
+        "story_goal": "帮助表达委屈和被安慰",
+        "virtue_focus": ["诚实表达", "同理心"],
+        "novelty_hook": "会变轻的心情小云朵",
+        "lesson_delivery": {
+          "show_dont_tell_rule": "把不开心画成小云朵，让安安通过说出来感受变轻。",
+          "child_choice": "安安选择把委屈说给妈妈听，并画在纸上。",
+          "natural_result": "小云变轻，安安知道感受可以被温柔听见。"
+        },
+        "family_plot_roles": [
+          {
+            "member": "妈妈徐贞",
+            "story_function": "倾听安安的真实感受",
+            "plot_moment": "妈妈坐下没有急着问，只说可以慢慢说。",
+            "relationship_warmth": "不催促、不评价，给安安表达空间。",
+            "virtue_support": "支持诚实表达。"
+          },
+          {
+            "member": "奶奶素云",
+            "story_function": "用小毯子和温柔话语安抚",
+            "plot_moment": "奶奶拿来软毯，并说“你的感受很重要”。",
+            "relationship_warmth": "用照顾让安安被理解。",
+            "virtue_support": "让安安感受到同理心。"
+          }
+        ],
+        "core_message": "不开心可以慢慢说，家人会听。",
+        "beginning": "安安心里出现一朵灰灰的小云。",
+        "middle": "妈妈安静倾听，奶奶用小毯子陪伴，安安把委屈画出来。",
+        "ending": "小云变轻，安安知道不开心也可以被温柔听见。",
+        "page_count": 12
+      },
+      "cover_page": {
+        "page_type": "cover_page",
+        "series_name": "安安的家庭故事绘本系列",
+        "book_title": "安安不开心的时候",
+        "subtitle": "情绪表达故事",
+        "cover_copy": "把小小的不开心，说给爱你的人听。",
+        "cover_scene_description": "安安抱着小兔子坐在软垫上，妈妈和奶奶在旁边温柔陪伴。",
+        "featured_family_members": ["妈妈", "奶奶"],
+        "illustration_prompt": "情绪表达封面插图，不带文字。",
+        "final_cover_image_prompt": "生成封面成品图，准确写出《安安不开心的时候》，安安、妈妈和奶奶温柔陪伴，不要错字乱码。",
+        "print_notes": "封面安静温暖。"
+      },
+      "title_copyright_page": {"page_type": "title_copyright_page", "book_title": "安安不开心的时候", "prepared_for": "送给安安", "created_by": "安安的家人", "use_note": "家庭私印与亲子共读使用。", "privacy_note": "不包含学校、住址、电话。"},
+      "gift_dedication_page": {"page_type": "gift_dedication_page", "title": "送给安安的话", "message": "愿安安知道，所有感受都可以被温柔听见。", "from_text": "爱你的家人"},
+      "family_intro_page": {"page_type": "family_intro_page", "title": "陪安安说说心情的人", "intro_text": "妈妈和奶奶会陪安安慢慢说。", "featured_members": [{"display_name": "妈妈", "full_name": "徐贞"}, {"display_name": "奶奶", "full_name": "素云"}], "closing_text": "说出来，就轻一点。"},
+      "story_pages": [
+        {"page_number": 1, "page_type": "story", "page_title": "小云朵", "page_text": "安安心里有一朵灰灰的小云。", "scene_description": "安安抱着小兔子坐在软垫上。", "featured_characters": ["安安"], "emotion_tone": "低落", "illustration_prompt": "安安和灰色小云，不带文字。", "final_page_image_prompt": "生成页面，标题“小云朵”，正文“安安心里有一朵灰灰的小云。”，中文准确。", "text_rendering_notes": "文字温柔。", "print_notes": "画面不阴暗。"},
+        {"page_number": 2, "page_type": "story", "page_title": "妈妈看见了", "page_text": "妈妈轻轻坐下，没有急着问。", "scene_description": "妈妈坐到安安身边。", "featured_characters": ["安安", "妈妈"], "emotion_tone": "被看见", "illustration_prompt": "妈妈陪安安，不带文字。", "final_page_image_prompt": "生成页面，标题“妈妈看见了”，正文“妈妈轻轻坐下，没有急着问。”，中文准确。", "text_rendering_notes": "短句。", "print_notes": "表情温柔。"},
+        {"page_number": 3, "page_type": "story", "page_title": "慢慢说", "page_text": "妈妈说：“你可以慢慢说。”", "scene_description": "妈妈握着安安的手。", "featured_characters": ["安安", "妈妈"], "emotion_tone": "安心", "illustration_prompt": "妈妈温柔倾听，不带文字。", "final_page_image_prompt": "生成页面，标题“慢慢说”，正文“妈妈说：“你可以慢慢说。””，中文准确。", "text_rendering_notes": "对话清楚。", "print_notes": "留白。"},
+        {"page_number": 4, "page_type": "story", "page_title": "一点点委屈", "page_text": "安安说：“我刚才有一点委屈。”", "scene_description": "安安小声表达委屈。", "featured_characters": ["安安", "妈妈"], "emotion_tone": "表达", "illustration_prompt": "安安表达委屈，不带文字。", "final_page_image_prompt": "生成页面，标题“一点点委屈”，正文“安安说：“我刚才有一点委屈。””，中文准确。", "text_rendering_notes": "不加大道理。", "print_notes": "画面安全。"},
+        {"page_number": 5, "page_type": "story", "page_title": "奶奶的小毯子", "page_text": "奶奶拿来一条软软的小毯子。", "scene_description": "奶奶拿着小毯子过来。", "featured_characters": ["安安", "奶奶"], "emotion_tone": "被照顾", "illustration_prompt": "奶奶拿小毯子，不带文字。", "final_page_image_prompt": "生成页面，标题“奶奶的小毯子”，正文“奶奶拿来一条软软的小毯子。”，中文准确。", "text_rendering_notes": "文字清楚。", "print_notes": "色彩柔和。"},
+        {"page_number": 6, "page_type": "story", "page_title": "抱一抱", "page_text": "安安把小兔子抱得更紧一点。", "scene_description": "安安抱紧小兔子。", "featured_characters": ["安安"], "emotion_tone": "自我安抚", "illustration_prompt": "安安抱紧小兔子，不带文字。", "final_page_image_prompt": "生成页面，标题“抱一抱”，正文“安安把小兔子抱得更紧一点。”，中文准确。", "text_rendering_notes": "不要遮挡安安表情。", "print_notes": "安静画面。"},
+        {"page_number": 7, "page_type": "story", "page_title": "画出来", "page_text": "安安把小云画在粉色纸上。", "scene_description": "安安画一朵小云。", "featured_characters": ["安安", "妈妈"], "emotion_tone": "整理感受", "illustration_prompt": "安安画小云，不带文字。", "final_page_image_prompt": "生成页面，标题“画出来”，正文“安安把小云画在粉色纸上。”，中文准确。", "text_rendering_notes": "纸上不写乱码。", "print_notes": "画纸可无字。"},
+        {"page_number": 8, "page_type": "story", "page_title": "小云变轻", "page_text": "说出来以后，小云变轻了一点。", "scene_description": "灰云变成浅色云。", "featured_characters": ["安安", "妈妈", "奶奶"], "emotion_tone": "缓和", "illustration_prompt": "小云变轻，不带文字。", "final_page_image_prompt": "生成页面，标题“小云变轻”，正文“说出来以后，小云变轻了一点。”，中文准确。", "text_rendering_notes": "短句清楚。", "print_notes": "不阴暗。"},
+        {"page_number": 9, "page_type": "story", "page_title": "奶奶听见", "page_text": "奶奶说：“你的感受很重要。”", "scene_description": "奶奶温柔看着安安。", "featured_characters": ["安安", "奶奶"], "emotion_tone": "被理解", "illustration_prompt": "奶奶倾听，不带文字。", "final_page_image_prompt": "生成页面，标题“奶奶听见”，正文“奶奶说：“你的感受很重要。””，中文准确。", "text_rendering_notes": "对话准确。", "print_notes": "温暖。"},
+        {"page_number": 10, "page_type": "story", "page_title": "深呼吸", "page_text": "安安和妈妈一起慢慢吸气、呼气。", "scene_description": "安安和妈妈做深呼吸。", "featured_characters": ["安安", "妈妈"], "emotion_tone": "平静", "illustration_prompt": "一起深呼吸，不带文字。", "final_page_image_prompt": "生成页面，标题“深呼吸”，正文“安安和妈妈一起慢慢吸气、呼气。”，中文准确。", "text_rendering_notes": "不出现练习压力。", "print_notes": "动作自然。"},
+        {"page_number": 11, "page_type": "story", "page_title": "亮一点", "page_text": "安安心里的小灯，慢慢亮了一点。", "scene_description": "安安心口有柔和小灯。", "featured_characters": ["安安"], "emotion_tone": "恢复", "illustration_prompt": "小灯亮起，不带文字。", "final_page_image_prompt": "生成页面，标题“亮一点”，正文“安安心里的小灯，慢慢亮了一点。”，中文准确。", "text_rendering_notes": "文字柔和。", "print_notes": "小灯温暖。"},
+        {"page_number": 12, "page_type": "story", "page_title": "可以再说", "page_text": "安安知道，下次不开心，也可以慢慢说。", "scene_description": "安安、妈妈和奶奶坐在一起。", "featured_characters": ["安安", "妈妈", "奶奶"], "emotion_tone": "安全", "illustration_prompt": "家人坐在一起，不带文字。", "final_page_image_prompt": "生成页面，标题“可以再说”，正文“安安知道，下次不开心，也可以慢慢说。”，中文准确。", "text_rendering_notes": "不要说教。", "print_notes": "结尾温暖。"}
+      ],
+      "ending_page": {"page_type": "ending_page", "ending_title": "故事读完啦", "ending_message": "安安知道，不开心也可以被温柔听见。", "parent_child_questions": ["你什么时候也有小云朵？"], "encouragement": "每一种感受，都可以慢慢说。"},
+      "back_cover_page": {"page_type": "back_cover_page", "series_name": "安安的家庭故事绘本系列", "back_cover_title": "下一次，我们再一起走进一个新故事", "back_cover_copy": "故事也藏在轻轻说出来的心情里。"},
+      "print_book_structure": {"book_format": "printable_story_picture_book", "default_page_count": 16, "binding_suggestion": "骑马钉或胶装"},
+      "parent_guide": {"reading_tone": "先听感受，不急着讲道理。", "questions": ["你觉得安安现在是什么心情？", "你想抱抱谁？"]},
+      "safety_notes": ["情绪波动有温柔安抚和安全结尾。", "不含隐私信息。"]
+    }
+  ],
+  "batch_summary": {
+    "series_title": "安安的家庭故事绘本系列",
+    "story_count": 3,
+    "stories": [
+      {"title": "安安和月亮小兔子的晚安路", "theme": "睡前温暖故事", "featured_family_members": ["妈妈", "爷爷"], "story_pages": 12, "print_suggestion": "16页小册子"},
+      {"title": "安安的花园寻宝小队", "theme": "家庭冒险故事", "featured_family_members": ["爸爸", "表姐雨涵", "表哥航航"], "story_pages": 12, "print_suggestion": "16页小册子"},
+      {"title": "安安不开心的时候", "theme": "情绪表达故事", "featured_family_members": ["妈妈", "奶奶"], "story_pages": 12, "print_suggestion": "16页小册子"}
+    ],
+    "shared_visual_style": "温馨水彩儿童绘本风格",
+    "privacy_note": "家庭私印版可显示姓名，但不包含学校、地址、电话等隐私信息。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "page_type": "ending_page",
+  "ending_title": "今天玩完啦",
+  "ending_message": "今天，安安和家人一起数了数、比了比、想了想，数学变成了好玩的小游戏。",
+  "review_points": ["合起来是多少", "拿走后还剩多少", "数一数每一个"],
+  "parent_child_questions": [
+    "你最喜欢哪一张卡片？",
+    "你想和谁再玩一次数学游戏？",
+    "你还想数一数家里的什么东西？"
+  ],
+  "encouragement": "慢慢来，每一次观察和尝试都很棒。",
+  "image_prompt": "",
+  "print_notes": ""
+}

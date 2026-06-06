@@ -1,0 +1,30 @@
+{
+  "book_format": "printable_math_picture_card_book",
+  "recommended_size": "A5 或 210mm x 210mm 方形小册子",
+  "orientation": "portrait 或 square",
+  "default_page_count": 16,
+  "binding_suggestion": "骑马钉、胶装或环装",
+  "page_order": [
+    "cover_page",
+    "title_copyright_page",
+    "gift_dedication_page",
+    "family_intro_page",
+    "math_cards",
+    "family_activity_page",
+    "progress_record_page",
+    "ending_page",
+    "back_cover_page"
+  ],
+  "card_layout_options": [
+    "每页1张大卡，适合小册子",
+    "A4每页4张卡，适合裁剪",
+    "A4每页6张卡，适合小卡片"
+  ],
+  "bleed_suggestion": "如需专业印刷，建议四周预留3mm出血。",
+  "safe_margin_suggestion": "重要文字距离裁切边至少8-10mm。",
+  "image_resolution_suggestion": "用于打印的插图建议高清，物品数量必须清晰可数。",
+  "font_suggestion": "正文使用圆润、清晰、适合儿童阅读的字体。",
+  "color_suggestion": "使用柔和低饱和色，避免大面积刺眼颜色。",
+  "paper_suggestion": "家庭打印可用较厚哑光纸；正式装订可用哑粉纸或高白道林纸。",
+  "export_notes": "导出PDF时建议每页单独成页，不要把跨页内容压缩到同一页。"
+}
